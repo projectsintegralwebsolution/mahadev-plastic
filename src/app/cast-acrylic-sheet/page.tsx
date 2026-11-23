@@ -79,10 +79,10 @@ export default function CastAcrylicSheetPage() {
                 <div className="product-content-block">
                   <h2>Heavy-Duty Cell-Cast PMMA Engineered for CNC Machining &amp; Chemical Resistance</h2>
                   <p>
-                    Mahadev Plastic is a premier <strong>Cast Acrylic Sheet Manufacturer in India</strong>, specializing in the cell-casting method between optically flat tempered glass molds. This process yields polymer chains with substantially higher molecular weight than standard extruded acrylic, resulting in exceptional 75 MPa tensile strength, superior thermal tolerance, and resistance to chemical solvents.
+                    Mahadev Plastic is an established <strong>Cast Acrylic Sheet Manufacturer in India</strong>, specializing in the cell-casting method between optically flat tempered glass molds. This polymerization sequence yields polymer chains with substantially higher molecular weight (up to 3 × 10⁶ g/mol) than standard continuous extruded acrylic. The resulting polymer exhibits exceptional 75 MPa tensile strength, superior thermal tolerance, and high resistance to chemical solvent attack.
                   </p>
                   <p>
-                    For CNC routing, high-speed milling, and CO2 laser engraving, our cell cast sheets deliver pristine, chip-free cuts without edge gumming or melting. If your project prioritizes maximum light transmission for display covers, explore our{" "}
+                    For CNC routing, high-speed milling, and CO2 laser engraving, our cell cast sheets deliver pristine, chip-free cuts without edge gumming, melting, or burrs. If your project prioritizes maximum light transmission for display covers, explore our{" "}
                     <Link href="/acrylic-transparent-sheet" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
                       transparent acrylic sheets
                     </Link>
@@ -92,6 +92,57 @@ export default function CastAcrylicSheetPage() {
                     </Link>{" "}
                     for high-visibility edge-glow brand logos.
                   </p>
+                </div>
+              </div>
+
+              {/* Cast vs Extruded Engineering Comparison Table */}
+              <div className="product-content-block">
+                <h2>Cell-Cast Acrylic vs. Extruded Acrylic: Engineering Comparison</h2>
+                <p>
+                  Understanding the structural differences between cell-cast and extruded PMMA prevents machining failures, laser edge burns, and solvent crazing:
+                </p>
+                <div className="table-responsive" style={{ marginTop: "16px" }}>
+                  <table className="specs-table">
+                    <thead>
+                      <tr>
+                        <th>Property / Characteristic</th>
+                        <th>Mahadev Cell-Cast PMMA</th>
+                        <th>Continuous Extruded PMMA</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Molecular Weight (Average)</td>
+                        <td>Very High (~1,000,000 to 3,000,000 g/mol)</td>
+                        <td>Moderate (~100,000 to 250,000 g/mol)</td>
+                      </tr>
+                      <tr>
+                        <td>CO2 Laser Cutting Performance</td>
+                        <td>Leaves polished, crystal-clear edges with no melting</td>
+                        <td>Gummy edges; forms raised melted beads along kerf</td>
+                      </tr>
+                      <tr>
+                        <td>CNC Routing &amp; High-Speed Milling</td>
+                        <td>Crisp, chip-free routing; clean chips ejected cleanly</td>
+                        <td>Prone to chip re-welding; softens at high tool friction</td>
+                      </tr>
+                      <tr>
+                        <td>Solvent Cementing &amp; Crazing Resistance</td>
+                        <td>High resistance to stress crazing under solvents</td>
+                        <td>High internal stress; easily crazes along glued seams</td>
+                      </tr>
+                      <tr>
+                        <td>Thermoforming Temperature Window</td>
+                        <td>Wide window (160°C to 185°C); retains memory</td>
+                        <td>Narrow window (140°C to 155°C); prone to sag</td>
+                      </tr>
+                      <tr>
+                        <td>Available Thickness Range</td>
+                        <td>2.0 mm up to 50.0 mm heavy industrial gauges</td>
+                        <td>Generally limited to 1.5 mm to 12.0 mm</td>
+                      </tr>
+                    </tbody>
+                  </table>
                 </div>
               </div>
 
@@ -106,6 +157,40 @@ export default function CastAcrylicSheetPage() {
                 <p>
                   Unlike continuous extruded acrylic which has shorter polymer chains prone to edge gumming and stress-crazing under solvents, cell-cast acrylic exhibits ultra-high molecular weight. This enables high-speed CNC milling and clean CO2 laser cutting without burrs or localized melting. Cell-cast sheets also provide chemical resistance against dilute inorganic acids, alkalis, oils, and aliphatic hydrocarbons, making them the preferred material for chemical inspection viewports, acoustic sound barriers, and heavy machinery enclosures in gauges from 2.0 mm up to 50 mm.
                 </p>
+              </div>
+
+              {/* Machining & Fabrication Guide */}
+              <div className="product-content-block">
+                <h2>Machining Guidelines for Cast Acrylic: Tooling, Feeds &amp; Speeds</h2>
+                <p>
+                  To maximize surface finish and tool life when machining Mahadev cast acrylic sheets, adhere to these verified workshop parameters:
+                </p>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", gap: "16px", marginTop: "16px" }}>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>CNC Routing Tooling</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      Use solid carbide single-flute upward spiral O-flute cutters. Spindle speeds: 18,000–22,000 RPM at a feed rate of 2.5–4.5 m/min. Maintain upward chip evacuation to prevent chip packing.
+                    </p>
+                  </div>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Laser Cutting &amp; Engraving</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      Cut with low air assist (0.5–1.0 bar) for mirror-polished cut edges. For surface raster engraving, cell cast turns a frosted bright white, creating exceptional typographic contrast.
+                    </p>
+                  </div>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Drilling Deep Holes</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      Modify drill bits to a 60°–80° tip with a 0°–5° negative rake angle. Use a peck drilling cycle with water or water-soluble coolant for sheets exceeding 10 mm thickness.
+                    </p>
+                  </div>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Thermoforming &amp; Bending</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      Pre-dry sheets in an air-circulating oven at 75°C–80°C (1 hour per mm of thickness) if stored in high humidity, then heat uniformly to 160°C–180°C for smooth vacuum forming.
+                    </p>
+                  </div>
+                </div>
               </div>
 
               <div className="product-content-block">

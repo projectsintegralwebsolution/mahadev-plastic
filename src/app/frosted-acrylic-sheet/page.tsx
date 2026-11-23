@@ -79,10 +79,10 @@ export default function FrostedAcrylicSheetPage() {
                 <div className="product-content-block">
                   <h2>Satin Matte PMMA Engineered for Glare-Free LED Diffusion &amp; Architectural Privacy</h2>
                   <p>
-                    Mahadev Plastic is a leading <strong>Frosted Acrylic Sheet Manufacturer in India</strong>, producing single-sided and double-sided matte satin acrylic sheets. Our proprietary surface texturing provides 50% to 75% light transmission while completely diffusing LED diode pixelation and eliminating harsh reflections.
+                    Mahadev Plastic is an established <strong>Frosted Acrylic Sheet Manufacturer in India</strong>, producing single-sided and double-sided matte satin acrylic sheets. Our proprietary in-mold surface texturing provides 50% to 75% light transmission while completely diffusing harsh LED diode hot-spots, eliminating glare and casting soft ambient illumination.
                   </p>
                   <p>
-                    Unlike sandblasted or acid-etched glass which is heavy, brittle, and prone to fingerprint staining, our frosted sheets are 10 times more impact-resistant, lightweight, and naturally resist oil smudges. For crystal-clear showcase displays, compare our{" "}
+                    Unlike sandblasted or acid-etched glass which is heavy, brittle, and prone to oily fingerprint staining, our frosted sheets are 10 times more impact-resistant, lightweight, and naturally resist fingerprint smudges. For crystal-clear showcase displays, compare our{" "}
                     <Link href="/acrylic-transparent-sheet" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
                       clear transparent acrylic sheets
                     </Link>
@@ -95,6 +95,52 @@ export default function FrostedAcrylicSheetPage() {
                 </div>
               </div>
 
+              {/* Single-Sided vs Double-Sided Matte Comparison */}
+              <div className="product-content-block">
+                <h2>Single-Sided Matte vs. Double-Sided Satin Frosted Acrylic</h2>
+                <p>
+                  We cast both single-sided and double-sided frosted PMMA to address different signage, printing, and architectural privacy requirements:
+                </p>
+                <div className="table-responsive" style={{ marginTop: "16px" }}>
+                  <table className="specs-table">
+                    <thead>
+                      <tr>
+                        <th>Feature / Metric</th>
+                        <th>Single-Sided Matte (Frosted / Glossy)</th>
+                        <th>Double-Sided Satin (Matte / Matte)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Surface Configuration</td>
+                        <td>One side textured satin matte; reverse side high-gloss</td>
+                        <td>Both front and back surfaces textured satin matte</td>
+                      </tr>
+                      <tr>
+                        <td>Direct UV / Vinyl Printing</td>
+                        <td>Excellent; glossy side provides smooth adhesion for vinyl</td>
+                        <td>Best for direct UV flatbed printing on textured grain</td>
+                      </tr>
+                      <tr>
+                        <td>Fingerprint &amp; Scratch Concealment</td>
+                        <td>Matte face hides smudges; glossy face needs cleaning</td>
+                        <td>Superior; 360° fingerprint and minor scratch resistance</td>
+                      </tr>
+                      <tr>
+                        <td>Primary Applications</td>
+                        <td>Illuminated lightboxes, signage facings, menu boards</td>
+                        <td>Freestanding desk partitions, cubicle dividers, lamp shades</td>
+                      </tr>
+                      <tr>
+                        <td>Visual Privacy Level</td>
+                        <td>Translucent; obscures direct shape visibility</td>
+                        <td>High privacy; completely diffuses silhouettes under light</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
               <div className="product-content-block">
                 <h2>Performance Advantages Over Traditional Etched Glass</h2>
                 <p>
@@ -103,6 +149,40 @@ export default function FrostedAcrylicSheetPage() {
                 <p>
                   We manufacture both single-sided matte (one side glossy, one side satin) and double-sided frosted variants. Single-sided sheets are favored for illuminated signage and lightbox facings where the glossy reverse facilitates smooth vinyl or UV-printed graphic application. Double-sided satin sheets are specified for freestanding office dividers, privacy screens, and dual-direction light fixtures. The non-porous surface resists finger oils and chemical sanitizers, ensuring easy maintenance in commercial offices, hospitals, and hospitality environments. Available in 8ft × 4ft (2440 × 1220 mm) formats in thicknesses from 2.0 mm to 15.0 mm.
                 </p>
+              </div>
+
+              {/* LED Lighting & Luminaire Engineering Section */}
+              <div className="product-content-block">
+                <h2>LED Diffuser Engineering &amp; Luminaire Design Guidelines</h2>
+                <p>
+                  For lighting manufacturers, architectural fixture designers, and illuminated channel letter fabricators, frosted acrylic solves critical optical challenges:
+                </p>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", gap: "16px", marginTop: "16px" }}>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>LED Diode Hot-Spot Elimination</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      Micro-textured surface scatters directional LED beam angles evenly, transforming harsh pinpoint diodes into a continuous, soothing surface glow.
+                    </p>
+                  </div>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Optimal Distance-to-Pitch Ratio</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      Maintain a minimum distance of 30 mm to 50 mm between the LED module and the diffuser sheet to ensure 100% uniform light dispersion across the panel.
+                    </p>
+                  </div>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Thermoforming Textured Panels</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      Cell-cast frosted acrylic retains its satin texture even during curve bending and vacuum thermoforming, making it ideal for curved architectural lighting troughs.
+                    </p>
+                  </div>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Cleaning &amp; Maintenance Care</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      Clean with mild soapy water or antistatic plastic cleaner using a clean microfiber cloth. Never use abrasive scouring pads which could polish out the matte texture.
+                    </p>
+                  </div>
+                </div>
               </div>
 
               <div className="product-content-block">

@@ -79,7 +79,7 @@ export default function FluorescentAcrylicSheetPage() {
                 <div className="product-content-block">
                   <h2>Radiant Edge-Glow PMMA Sheets for High-Impact Retail &amp; Signage Displays</h2>
                   <p>
-                    Mahadev Plastic is a premier <strong>Fluorescent Acrylic Sheet Manufacturer in India</strong>, casting luminous colored acrylic sheets embedded with advanced light-gathering fluorophore chemistry. Ambient room light is captured across the sheet faces and concentrated along the edges via total internal reflection, creating a vibrant perimeter glow without any internal wiring or LED bulbs.
+                    Mahadev Plastic is an established <strong>Fluorescent Acrylic Sheet Manufacturer in India</strong>, casting luminous colored acrylic sheets compounded with advanced light-gathering fluorophore chemistry. The transparent sheet body captures ambient room daylight across its wide planar faces and channels it outward through total internal reflection, releasing an intense, electric perimeter glow without requiring internal electrical wiring or embedded LEDs.
                   </p>
                   <p>
                     Under 365nm–395nm UV blacklight or blue light lamps, our fluorescent sheets exhibit intense luminescence. They are widely used for illuminated brand logos, futuristic bar shelves, and high-end cosmetic counters. For crystal-clear display pedestals, pair with our{" "}
@@ -92,6 +92,102 @@ export default function FluorescentAcrylicSheetPage() {
                     </Link>{" "}
                     for soft backlighting balance.
                   </p>
+                </div>
+              </div>
+
+              {/* Edge Glow Physics & Color Wavelength Table */}
+              <div className="product-content-block">
+                <h2>The Science of Edge-Glow: Light Transmission &amp; Color Spectrum</h2>
+                <p>
+                  Unlike standard tinted plastic, fluorescent acrylic acts as a passive solar concentrator. Special organic fluorophores absorb UV and high-frequency visible light (300–450 nm) and re-emit it at longer, visible wavelengths (500–650 nm) along the polished edges:
+                </p>
+                <div className="table-responsive" style={{ marginTop: "16px" }}>
+                  <table className="specs-table">
+                    <thead>
+                      <tr>
+                        <th>Neon Color Grade</th>
+                        <th>Dominant Emission Wavelength</th>
+                        <th>Visual Characteristic</th>
+                        <th>Best Workshop Applications</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Neon Electric Green</td>
+                        <td>~520 nm – 535 nm</td>
+                        <td>Intense lime-green glow; highest ambient visibility</td>
+                        <td>Safety indicators, retail POP risers, modern gaming logos</td>
+                      </tr>
+                      <tr>
+                        <td>Solar Amber Orange</td>
+                        <td>~585 nm – 600 nm</td>
+                        <td>Fiery edge glow; warm neon radiance under sunlight</td>
+                        <td>Restaurant signage, directional arrows, point-of-sale stands</td>
+                      </tr>
+                      <tr>
+                        <td>Hot Fluorescent Pink</td>
+                        <td>~610 nm – 625 nm</td>
+                        <td>Deep magenta/fuchsia perimeter radiance</td>
+                        <td>Cosmetics counters, fashion boutique branding, awards</td>
+                      </tr>
+                      <tr>
+                        <td>Radiant Laser Red</td>
+                        <td>~630 nm – 645 nm</td>
+                        <td>Ruby glow; high contrast against dark or white backdrops</td>
+                        <td>Warning placards, luxury perfume vitrines, bar accents</td>
+                      </tr>
+                      <tr>
+                        <td>Vivid Sky Cyan Blue</td>
+                        <td>~470 nm – 490 nm</td>
+                        <td>Aquamarine glow; striking response under blacklight</td>
+                        <td>Nightclub architecture, tech exhibition booths, liquor displays</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div className="product-content-block">
+                <h2>Laser Engraving &amp; Fabrication Characteristics</h2>
+                <p>
+                  When fluorescent acrylic is laser engraved or CNC routed, the surface disruption redirects internal light upward through the etched contours. This causes vector brand lettering and logos to radiate with the same brilliant luminescence as the sheet edges.
+                </p>
+                <p>
+                  During CO2 laser cutting, the material cuts cleanly with flame-polished perimeter edges that preserve internal light transmission without edge crazing. For retail display fabricators, these sheets can be thermoformed or line-bent at 150°C to 165°C into self-illuminating POP brochure holders, cosmetic display risers, and curved lighting fixtures. Our fluorescent grades are manufactured in standard 8ft × 4ft (2440 × 1220 mm) dimensions across vibrant shades including Neon Green, Electric Orange, Radiant Red, Luminous Yellow, Vivid Blue, and Hot Pink in 2.0 mm to 6.0 mm thicknesses.
+                </p>
+              </div>
+
+              {/* Edge Polishing & Engraving Best Practices */}
+              <div className="product-content-block">
+                <h2>Maximizing Edge Luminescence: Workshop Tooling Guidelines</h2>
+                <p>
+                  The brightness of the fluorescent edge glow depends directly on the optical quality of the perimeter edge:
+                </p>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", gap: "16px", marginTop: "16px" }}>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Laser Cutting Edge Quality</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      CO2 laser cutting instantly flame-polishes the cut edge, allowing total internal light to escape with zero diffusion loss. Always ensure correct focus to prevent diagonal striations.
+                    </p>
+                  </div>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Engraving Depth for Logos</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      Shallow raster engraving of 0.3 mm to 0.6 mm captures internal light effectively. Deeper engraving is unnecessary and can reduce mechanical flexural strength.
+                    </p>
+                  </div>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Diamond Edge Buffing for Saw Cuts</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      If sheets are cut on table saws or CNC routers, edge-scrape and polish with a cotton buffing wheel and aluminum oxide compound to restore full light emission.
+                    </p>
+                  </div>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Solvent Cementing Precautions</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      When assembling 3D letter boxes or display boxes, apply thin solvent cement with capillary action. Avoid excess run-off which can cloud the fluorescent dye along the seam.
+                    </p>
+                  </div>
                 </div>
               </div>
 

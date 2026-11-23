@@ -66,12 +66,12 @@ export const PHASE_ONE_SEO: Record<string, PageSeoConfig> = {
     title: "Acrylic Sheet Manufacturer in India | Mahadev Plastic",
     description:
       "Mahadev Plastic is a leading acrylic sheet manufacturer in India producing 100% virgin PMMA transparent, cast, frosted & fluorescent sheets. Get factory quotes.",
-    canonicalUrl: `${SITE_URL}/`,
+    canonicalUrl: SITE_URL,
     openGraph: {
       title: "Acrylic Sheet Manufacturer in India | Mahadev Plastic",
       description:
         "Leading acrylic sheet manufacturer in India. 100% virgin PMMA sheets in transparent, cast, frosted & fluorescent grades. Factory wholesale supply across India.",
-      url: `${SITE_URL}/`,
+      url: SITE_URL,
       image: `${SITE_URL}/images/3.jpg`,
       type: "website",
     },

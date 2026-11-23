@@ -79,10 +79,10 @@ export default function AcrylicTransparentSheetPage() {
                 <div className="product-content-block">
                   <h2>Crystal-Clear PMMA Sheets with Superior Light Transmission</h2>
                   <p>
-                    Mahadev Plastic is a leading <strong>Acrylic Transparent Sheet Manufacturer in India</strong>, casting premium polymethyl methacrylate sheets that provide up to 93% luminous transmission—outperforming traditional float glass while being half the weight and over 10 times more impact-resistant.
+                    Mahadev Plastic is an established <strong>Acrylic Transparent Sheet Manufacturer in India</strong>, casting optical-grade polymethyl methacrylate (PMMA) sheets that provide up to 93% luminous transmission—outperforming traditional float glass while being half the weight and over 10 times more impact-resistant.
                   </p>
                   <p>
-                    Produced using pure virgin MMA monomer in our automated Talasari plant, our transparent acrylic sheets are completely free of internal optical distortion, air bubbles, or haze. They are extensively specified by signage companies, interior architects, and industrial equipment builders who require glass-like aesthetics with shatterproof structural resilience. If your application calls for higher molecular density or extreme chemical resistance, consider our{" "}
+                    Produced using pure virgin methyl methacrylate (MMA) monomer at our automated Talasari plant, our transparent acrylic sheets are completely free of internal optical distortion, air bubbles, and yellow haze. They are extensively specified by signage companies, interior architects, and industrial equipment builders who require glass-like aesthetics with shatterproof structural resilience. If your application calls for higher molecular density or extreme chemical resistance, consider our{" "}
                     <Link href="/cast-acrylic-sheet" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
                       cell cast acrylic sheets
                     </Link>
@@ -95,6 +95,125 @@ export default function AcrylicTransparentSheetPage() {
                   <p>
                     With a refractive index of 1.49 and total luminous transmittance of 92% to 93%, our clear PMMA sheets deliver crystal-grade transparency without color fringing or chromatic aberration. Compared to standard soda-lime float glass (88%–90% light transmittance), our clear acrylic transmits more ambient daylight while reducing structural framing loads by 50%. Integrated UV-absorbing stabilizers ensure long-term exterior durability, preventing yellowing, surface hazing, or embrittlement even under prolonged tropical sun exposure.
                   </p>
+                </div>
+              </div>
+
+              {/* Float Glass vs Optical Acrylic Comparison Table */}
+              <div className="product-content-block">
+                <h2>Clear Float Glass vs. Mahadev Optical Transparent Acrylic</h2>
+                <p>
+                  When selecting materials for architectural glazing, museum display vitrines, or retail fit-outs, transparent acrylic provides distinct physical and structural advantages over inorganic glass:
+                </p>
+                <div className="table-responsive" style={{ marginTop: "16px" }}>
+                  <table className="specs-table">
+                    <thead>
+                      <tr>
+                        <th>Performance Parameter</th>
+                        <th>Standard Float Glass</th>
+                        <th>Mahadev Transparent Acrylic (PMMA)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Total Luminous Transmittance</td>
+                        <td>88% to 90% (Greenish edge tint)</td>
+                        <td>92% to 93% (Optically neutral, crystal clarity)</td>
+                      </tr>
+                      <tr>
+                        <td>Density / Weight (Specific Gravity)</td>
+                        <td>2.50 g/cm³ (Heavy)</td>
+                        <td>1.19 g/cm³ (52% lighter than glass)</td>
+                      </tr>
+                      <tr>
+                        <td>Impact Resistance</td>
+                        <td>Low (Shatters into dangerous shards)</td>
+                        <td>10× to 17× higher than glass (Shatter-resistant)</td>
+                      </tr>
+                      <tr>
+                        <td>Thermal Insulation (U-Value)</td>
+                        <td>~5.8 W/m²K (Poor thermal retention)</td>
+                        <td>~4.5 W/m²K (Better insulating barrier)</td>
+                      </tr>
+                      <tr>
+                        <td>Fabrication &amp; Machinability</td>
+                        <td>Requires wet diamond grinding; cannot thermoform</td>
+                        <td>Easy CO2 laser cutting, CNC routing, line bending</td>
+                      </tr>
+                      <tr>
+                        <td>UV Filtering Capability</td>
+                        <td>Transmits significant UV unless laminated</td>
+                        <td>Blocks up to 98% of harmful UV-A &amp; UV-B rays</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              {/* Gauge Thickness & Application Matrix */}
+              <div className="product-content-block">
+                <h2>Transparent Acrylic Thickness Selection Guide</h2>
+                <p>
+                  Choosing the appropriate thickness ensures structural rigidity without adding unnecessary material cost or deflection under load:
+                </p>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", gap: "16px", marginTop: "16px" }}>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>1.5 mm – 2.5 mm (Thin Gauge)</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      Certificate frames, artwork photo protection, poster snap frames, instrument cluster dials, and lightweight brochure pockets.
+                    </p>
+                  </div>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>3.0 mm – 4.5 mm (Standard Commercial)</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      Countertop display stands, illuminated LED sign faceplates, cosmetic organizers, retail merchandising trays, and brochure stands.
+                    </p>
+                  </div>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>5.0 mm – 8.0 mm (Structural Retail)</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      Free-standing sneeze guards, office cubicle screens, luxury showcase vitrines, bakery display cabinets, and shelf dividers.
+                    </p>
+                  </div>
+                  <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 6px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>10.0 mm – 25.0 mm (Heavy Architectural)</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      Architectural balustrade infills, luxury trophy blocks, museum display cases, cleanroom vision doors, and machine safety shields.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Maintenance & Polishing Best Practices */}
+              <div className="product-content-block">
+                <h2>Workshop Fabrication, Edge Polishing &amp; Maintenance Best Practices</h2>
+                <p>
+                  To preserve the 93% optical clarity of transparent acrylic throughout fabrication and installation, follow these practical workshop guidelines:
+                </p>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", gap: "16px", marginTop: "16px" }}>
+                  <div style={{ padding: "16px", backgroundColor: "#FFFFFF", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 8px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Flame Polishing Cut Edges</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      After scraping saw-cut edges with a cabinet scraper, swiftly pass an oxy-hydrogen micro-flame torch along the edge. The flame momentarily melts surface ridges, resulting in a glass-clear gloss.
+                    </p>
+                  </div>
+                  <div style={{ padding: "16px", backgroundColor: "#FFFFFF", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 8px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Capillary Solvent Bonding</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      Use methylene chloride-based acrylic solvent cement. Apply with a hypodermic needle syringe along joined seams; capillary action draws the liquid into the seam for an invisible, bubble-free chemical weld.
+                    </p>
+                  </div>
+                  <div style={{ padding: "16px", backgroundColor: "#FFFFFF", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 8px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Cleaning Without Crazing</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      Never use window cleaning sprays containing ammonia, alcohol, or dry rough cloths. Clean only with a plush microfiber towel dampened with lukewarm water and a drop of neutral dish soap.
+                    </p>
+                  </div>
+                  <div style={{ padding: "16px", backgroundColor: "#FFFFFF", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
+                    <h4 style={{ margin: "0 0 8px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Protective Film Handling</h4>
+                    <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
+                      All transparent sheets ship with heavy-duty PE film or thermoformable kraft paper. Keep the masking attached during CNC cutting and drilling; peel only after final on-site installation.
+                    </p>
+                  </div>
                 </div>
               </div>
 

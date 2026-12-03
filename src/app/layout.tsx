@@ -15,11 +15,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://mahadevplastic.com"),
   title: {
-    default: "Home | Acrylic Sheet Manufacturer in India | Mahadev Plastic",
+    default: "Acrylic Sheet Manufacturer in India | Mahadev Plastic",
     template: "%s | Mahadev Plastic",
   },
   description:
-    "Mahadev Plastic is a trusted acrylic sheet manufacturer in India offering transparent, frosted, cast & custom acrylic sheets with high quality, durability, and nationwide delivery.",
+    "Leading acrylic sheet manufacturer in India supplying 100% virgin PMMA transparent, cast, frosted & fluorescent 8x4 sheets at factory price. Get a quote.",
   keywords: [
     "Acrylic Sheet Manufacturer",
     "acrylic sheet manufacturer in India",
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
     apple: "/images/favicon.png",
   },
   openGraph: {
-    title: "Home | Acrylic Sheet Manufacturer in India | Mahadev Plastic",
+    title: "Acrylic Sheet Manufacturer in India | Mahadev Plastic",
     description:
-      "Mahadev Plastic is a trusted acrylic sheet manufacturer in India offering transparent, frosted, cast & custom acrylic sheets with high quality, durability, and nationwide delivery.",
+      "Leading acrylic sheet manufacturer in India supplying 100% virgin PMMA transparent, cast, frosted & fluorescent 8x4 sheets at factory price. Get a quote.",
     url: "https://mahadevplastic.com",
     siteName: "Mahadev Plastic",
     images: [
@@ -50,11 +50,18 @@ export const metadata: Metadata = {
         url: "/images/3.jpg",
         width: 1920,
         height: 889,
-        alt: "Mahadev Plastic - Acrylic Sheet Manufacturer",
+        alt: "Mahadev Plastic - Acrylic Sheet Manufacturer in India",
       },
     ],
-    locale: "en_US",
+    locale: "en_IN",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Acrylic Sheet Manufacturer in India | Mahadev Plastic",
+    description:
+      "Leading acrylic sheet manufacturer in India supplying 100% virgin PMMA transparent, cast, frosted & fluorescent 8x4 sheets at factory price.",
+    images: ["/images/3.jpg"],
   },
 };
 
@@ -66,23 +73,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        {/* Preload critical LCP Hero image (Responsive Mobile + Desktop) */}
-        <link
-          rel="preload"
-          as="image"
-          href="/images/3-mobile.webp?v=2"
-          type="image/webp"
-          media="(max-width: 767px)"
-          fetchPriority="high"
-        />
-        <link
-          rel="preload"
-          as="image"
-          href="/images/3.webp?v=2"
-          type="image/webp"
-          media="(min-width: 768px)"
-          fetchPriority="high"
-        />
         {/* Non-blocking Google Fonts Preconnect & Async Preload */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -132,7 +122,6 @@ export default function RootLayout({
             })();
           `}
         </Script>
-        <meta name="theme-color" content="#0D1B5F" />
       </head>
       <body>
         <Header />

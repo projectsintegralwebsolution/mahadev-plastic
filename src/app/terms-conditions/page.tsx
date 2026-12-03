@@ -4,8 +4,13 @@ import BreadcrumbBanner from "@/components/BreadcrumbBanner";
 import { COMPANY_INFO } from "@/data/company";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions | Mahadev Plastic",
+  title: {
+    absolute: "Terms & Conditions | Mahadev Plastic",
+  },
   description: "Read the website terms and conditions governing the use of the Mahadev Plastic website and product information.",
+  alternates: {
+    canonical: "https://mahadevplastic.com/terms-conditions",
+  },
 };
 
 export default function TermsConditionsPage() {

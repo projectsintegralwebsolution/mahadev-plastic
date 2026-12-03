@@ -4,8 +4,13 @@ import BreadcrumbBanner from "@/components/BreadcrumbBanner";
 import { COMPANY_INFO } from "@/data/company";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Mahadev Plastic",
+  title: {
+    absolute: "Privacy Policy | Mahadev Plastic",
+  },
   description: "Read the website privacy policy for Mahadev Plastic regarding personal information, data handling, and communication.",
+  alternates: {
+    canonical: "https://mahadevplastic.com/privacy-policy",
+  },
 };
 
 export default function PrivacyPolicyPage() {

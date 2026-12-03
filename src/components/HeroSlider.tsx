@@ -20,8 +20,8 @@ const SLIDES: Slide[] = [
   {
     id: 1,
     tagline: "Precision Acrylic. Trusted Quality.",
-    title: "Precision Acrylic Sheets Manufactured with Advanced Processes",
-    desc: "Engineered acrylic sheets manufactured with advanced processes to deliver clarity, strength, and reliability for industrial and commercial applications.",
+    title: "Leading Acrylic Sheet Manufacturer in India — 100% Virgin PMMA",
+    desc: "Engineered acrylic sheets manufactured with advanced cell-casting processes to deliver 93% optical clarity, strength, and reliability for industrial and commercial applications.",
     primaryBtnText: "Get in Touch",
     primaryBtnHref: "/contact-us",
     secondaryBtnText: "Explore Products",
@@ -103,7 +103,11 @@ export default function HeroSlider() {
           <div className="container" style={{ height: "100%" }}>
             <div className="hero-content">
               <span className="hero-tagline">{slide.tagline}</span>
-              <h1 className="hero-title">{slide.title}</h1>
+              {idx === 0 ? (
+                <h1 className="hero-title">{slide.title}</h1>
+              ) : (
+                <h2 className="hero-title">{slide.title}</h2>
+              )}
               <p className="hero-desc">{slide.desc}</p>
               <div className="hero-buttons">
                 <Link href={slide.primaryBtnHref} className="pxl-btn">

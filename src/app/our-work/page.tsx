@@ -50,48 +50,54 @@ const PROJECTS = [
     id: 1,
     title: "Commercial Architectural Glazing & Canopies",
     category: "Architectural Glazing",
-    image: "/images/2.jpg",
+    image: "/images/acrylic/acrylic-glazing-canopy-building.jpg",
     sheetType: "Cast Acrylic Transparent Sheets (10mm - 15mm)",
+    productSlug: "/acrylic-transparent-sheet",
     desc: "Precision casting and supply of heavy-gauge UV-stabilized transparent acrylic sheets for commercial atrium skylights and exterior architectural canopies, providing 93% optical clarity with exceptional storm resistance.",
   },
   {
     id: 2,
     title: "High-Visibility Retail POP & Edge-Glow Displays",
     category: "Retail Merchandising",
-    image: "/images/5.jpg",
+    image: "/images/acrylic/acrylic-edge-glow-retail-pop-display.jpg",
     sheetType: "Fluorescent Acrylic Sheets (Neon Green & Orange 3mm)",
+    productSlug: "/fluorescent-acrylic-sheet",
     desc: "Custom edge-glowing fluorescent acrylic fabrication panels supplied to premier fashion and cosmetic brands for illuminated product pedestals and attention-grabbing retail countertop displays.",
   },
   {
     id: 3,
     title: "Glare-Free Corporate Partitions & LED Diffusers",
     category: "Interior Architecture",
-    image: "/images/home1.jpg",
+    image: "/images/acrylic/acrylic-frosted-office-partition.jpg",
     sheetType: "Frosted Acrylic Sheets (Satin Matte Finish 4mm - 6mm)",
+    productSlug: "/frosted-acrylic-sheet",
     desc: "Dual-sided matte frosted acrylic panels manufactured for corporate headquarters in Mumbai and Pune, delivering privacy between open-plan workstations while softly diffusing natural daylight.",
   },
   {
     id: 4,
     title: "Luxury Temple Mandir & Hospitality Wall Cladding",
     category: "Decorative & Heritage",
-    image: "/images/home2.jpg",
+    image: "/images/acrylic/acrylic-mandir-mop-wall-cladding.jpg",
     sheetType: "Mother of Pearl (MOP) Acrylic Slabs (3mm - 8mm)",
+    productSlug: "/mop-acrylic-sheet",
     desc: "Supply of organic pearlescent MOP acrylic slabs for bespoke residential prayer rooms (mandirs) and luxury hotel elevator lobbies, offering opulent iridescent aesthetics without marble weight.",
   },
   {
     id: 5,
     title: "Industrial Machine Safety Guards & Chemical Windows",
     category: "Industrial Engineering",
-    image: "/images/ab6.webp",
+    image: "/images/acrylic/acrylic-machine-safety-guard-chemical-window.jpg",
     sheetType: "Heavy-Gauge Cell Cast Acrylic (12mm - 20mm)",
+    productSlug: "/cast-acrylic-sheet",
     desc: "Supplying shatter-resistant, stress-relieved transparent acrylic observation shields for automated CNC machining centres, packaging lines, and pharmaceutical cleanroom containment units.",
   },
   {
     id: 6,
     title: "3D Illuminated LED Channel Lettering & Signage",
     category: "Outdoor Advertising",
-    image: "/images/3.jpg",
+    image: "/images/acrylic/acrylic-led-channel-letter-signage.jpg",
     sheetType: "Opal White & Custom Colored Acrylic Sheets (3mm)",
+    productSlug: "/acrylic-sheets",
     desc: "Manufacture of high-diffusion opal acrylic sheets for outdoor corporate building identification fascias and 3D illuminated letters with uniform luminance and zero LED hotspot shadowing.",
   },
 ];
@@ -191,7 +197,11 @@ export default function OurWorkPage() {
                 <div style={{ position: "relative", width: "100%", height: "220px", overflow: "hidden" }}>
                   <img
                     src={proj.image}
-                    alt={proj.title}
+                    alt={`${proj.title} - ${proj.sheetType} by Mahadev Plastic`}
+                    width={600}
+                    height={360}
+                    loading="lazy"
+                    decoding="async"
                     style={{ width: "100%", height: "100%", objectFit: "cover" }}
                   />
                   <div
@@ -239,7 +249,9 @@ export default function OurWorkPage() {
                     }}
                   >
                     <Layers size={14} />
-                    <span>{proj.sheetType}</span>
+                    <Link href={proj.productSlug} style={{ color: "inherit", textDecoration: "underline" }}>
+                      {proj.sheetType}
+                    </Link>
                   </div>
 
                   <p
@@ -320,11 +332,14 @@ export default function OurWorkPage() {
 
             <div className="about-images-wrapper">
               <img
-                src="/images/about/facility-2.png"
+                src="/images/acrylic/acrylic-sheet-cnc-fabrication-unit.jpg"
                 alt="Mahadev Plastic CNC cutting, sizing and quality fabrication unit for acrylic sheets at Talasari, Maharashtra - automated masking and precision finishing"
+                width={900}
+                height={600}
                 className="about-img-main"
                 style={{ width: "100%", height: "clamp(280px, 32vw, 420px)", objectFit: "cover", borderRadius: "var(--radius-md)" }}
                 loading="lazy"
+                decoding="async"
               />
             </div>
           </div>

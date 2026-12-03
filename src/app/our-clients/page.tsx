@@ -51,30 +51,35 @@ const CLIENT_SECTORS = [
     title: "Signage, Advertising & LED Channel Letters",
     desc: "Supplying premier cell cast clear, opal white, and vibrant edge-glow fluorescent acrylic sheets to commercial signmakers and digital printing houses for weatherproof outdoor fascias and illuminated 3D channel letters.",
     sheetsSupplied: "Cast Clear, Opal White Diffuser, Fluorescent Edge Glow",
+    productSlug: "/fluorescent-acrylic-sheet",
   },
   {
     icon: Building2,
     title: "Architectural & Interior Design Contractors",
     desc: "Partnering with interior architects and fit-out contractors for frosted privacy partitions, acoustic barriers, ceiling louvers, and bespoke Mother of Pearl decorative panels across corporate offices and luxury residences.",
     sheetsSupplied: "Frosted Satin Matte, MOP Decorative Slabs, Heavy Gauge Clear",
+    productSlug: "/frosted-acrylic-sheet",
   },
   {
     icon: Store,
     title: "Retail Brands & POP Display Fabricators",
     desc: "Equipping retail fixtures and cosmetic merchandisers with optically flawless PMMA sheets for perfume showcases, display pedestals, branded vitrines, and countertop POS stands.",
     sheetsSupplied: "Transparent High-Gloss, Fluorescent Neon, Custom Tinted",
+    productSlug: "/acrylic-transparent-sheet",
   },
   {
     icon: Factory,
     title: "Industrial Machinery & OEM Equipment Builders",
     desc: "Delivering dimensionally calibrated, shatter-resistant cast acrylic sheets for transparent machine observation windows, laser safety barriers, laboratory enclosures, and chemical sight glasses.",
     sheetsSupplied: "6mm–25mm Heavy Gauge Cast Acrylic, Scratch Resistant",
+    productSlug: "/cast-acrylic-sheet",
   },
   {
     icon: Award,
     title: "Luxury Furniture & Temple Mandir Artisans",
     desc: "Supplying artisanal furniture makers and mandir sculptors with exotic Mother of Pearl (MOP) and marbled acrylic laminates that combine timeless heritage aesthetics with modern polymer durability.",
     sheetsSupplied: "MOP Acrylic Sheets, Pearlescent Laminates, Translucent Sheets",
+    productSlug: "/mop-acrylic-sheet",
   },
 ];
 
@@ -214,7 +219,9 @@ export default function OurClientsPage() {
                     }}
                   >
                     <span style={{ color: "var(--text-light)", fontWeight: 500 }}>Key Materials Supplied: </span>
-                    {sector.sheetsSupplied}
+                    <Link href={sector.productSlug} style={{ color: "var(--primary)", textDecoration: "underline" }}>
+                      {sector.sheetsSupplied}
+                    </Link>
                   </div>
                 </div>
               );
@@ -229,11 +236,14 @@ export default function OurClientsPage() {
           <div className="about-section-grid">
             <div className="about-images-wrapper">
               <img
-                src="/images/about/facility-3.png"
+                src="/images/acrylic/acrylic-sheet-warehouse-dispatch.jpg"
                 alt="Mahadev Plastic bulk acrylic sheet warehouse and wholesale dispatch facility in Talasari Maharashtra - supplying industries across India with 2mm to 25mm thickness inventory"
+                width={900}
+                height={600}
                 className="about-img-main"
                 style={{ width: "100%", height: "clamp(280px, 32vw, 420px)", objectFit: "cover", borderRadius: "var(--radius-md)" }}
                 loading="lazy"
+                decoding="async"
               />
             </div>
 

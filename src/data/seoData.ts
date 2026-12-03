@@ -2,6 +2,7 @@
  * Comprehensive SEO Dictionary for Mahadev Plastic (Phase 1)
  * Tailored for B2B Industrial Manufacturing & Enquiry-Based Architecture
  */
+import { PRODUCTS, getProductBySlug } from "@/data/products";
 
 export interface PageSeoConfig {
   focusKeyword: string;
@@ -65,12 +66,12 @@ export const PHASE_ONE_SEO: Record<string, PageSeoConfig> = {
     },
     title: "Acrylic Sheet Manufacturer in India | Mahadev Plastic",
     description:
-      "Mahadev Plastic is a leading acrylic sheet manufacturer in India producing 100% virgin PMMA transparent, cast, frosted & fluorescent sheets. Get factory quotes.",
+      "Leading acrylic sheet manufacturer in India supplying 100% virgin PMMA transparent, cast, frosted & fluorescent 8x4 sheets at factory price. Get a quote.",
     canonicalUrl: SITE_URL,
     openGraph: {
       title: "Acrylic Sheet Manufacturer in India | Mahadev Plastic",
       description:
-        "Leading acrylic sheet manufacturer in India. 100% virgin PMMA sheets in transparent, cast, frosted & fluorescent grades. Factory wholesale supply across India.",
+        "Leading acrylic sheet manufacturer in India supplying 100% virgin PMMA transparent, cast, frosted & fluorescent 8x4 sheets at factory price.",
       url: SITE_URL,
       image: `${SITE_URL}/images/3.jpg`,
       type: "website",
@@ -98,17 +99,17 @@ export const PHASE_ONE_SEO: Record<string, PageSeoConfig> = {
         "precision tolerance acrylic sheet company Palghar",
       ],
     },
-    title: "Acrylic Sheet Manufacturing Company | Mahadev Plastic",
+    title: "Acrylic Sheet Manufacturing Company in India | Mahadev",
     description:
-      "Learn about Mahadev Plastic, India's leading acrylic sheet manufacturer in Talasari, Maharashtra. Explore our cell-cast PMMA plant, capacity & quality standards.",
+      "Mahadev Plastic is an acrylic sheet manufacturing company in India (Talasari, Maharashtra) with cleanroom cell-cast PMMA lines & pan-India bulk supply.",
     canonicalUrl: `${SITE_URL}/about-us`,
     openGraph: {
-      title: "Acrylic Sheet Manufacturing Company | Mahadev Plastic",
+      title: "Acrylic Sheet Manufacturing Company in India | Mahadev Plastic",
       description:
         "Discover Mahadev Plastic's advanced acrylic sheet manufacturing infrastructure in Talasari, Maharashtra. Cell casting lines, virgin MMA grade, and nationwide supply.",
       url: `${SITE_URL}/about-us`,
-      image: `${SITE_URL}/images/ab1.webp`,
-      type: "article",
+      image: `${SITE_URL}/images/about/acrylic-sheet-manufacturing-plant-talasari.jpg`,
+      type: "website",
     },
     aiOverviewHook:
       "Founded in Talasari, Maharashtra, Mahadev Plastic specializes in cell casting polymethyl methacrylate (PMMA) using computerized thermal cycles and automated cleanroom polymerization lines to ensure consistent optical transmission and stress-relieved sheets.",
@@ -133,16 +134,16 @@ export const PHASE_ONE_SEO: Record<string, PageSeoConfig> = {
         "custom cut acrylic sheet supplier for lighting manufacturers",
       ],
     },
-    title: "Our Clients & B2B Partners | Mahadev Plastic India",
+    title: "Industrial Acrylic Sheet Suppliers India | Our Clients",
     description:
-      "Trusted acrylic sheet manufacturing partner for signage fabricators, interior architects, retail fixture brands, and OEM industrial clients across India.",
+      "Trusted industrial acrylic sheet suppliers for 500+ B2B commercial clients, signage makers, interior designers & OEM fabricators across India. Bulk supply.",
     canonicalUrl: `${SITE_URL}/our-clients`,
     openGraph: {
-      title: "Our Clients & B2B Partners | Mahadev Plastic India",
+      title: "Industrial Acrylic Sheet Suppliers India | Mahadev Plastic",
       description:
         "Discover why 500+ commercial fabricators, signage brands, and architectural firms across India choose Mahadev Plastic for bulk acrylic sheet manufacturing.",
       url: `${SITE_URL}/our-clients`,
-      image: `${SITE_URL}/images/about/facility-3.png`,
+      image: `${SITE_URL}/images/acrylic/acrylic-sheet-warehouse-dispatch.jpg`,
       type: "website",
     },
     aiOverviewHook:
@@ -168,16 +169,16 @@ export const PHASE_ONE_SEO: Record<string, PageSeoConfig> = {
         "heavy gauge acrylic safety acoustic barrier projects India",
       ],
     },
-    title: "Acrylic Sheet Projects & Work | Mahadev Plastic",
+    title: "Acrylic Sheet Fabrication Projects & Work | Mahadev",
     description:
-      "Explore custom acrylic sheet projects by Mahadev Plastic: architectural glazing, illuminated retail signage, LED light diffusers, and luxury interior claddings.",
+      "Explore acrylic sheet fabrication projects by Mahadev Plastic: architectural glazing, LED channel signage, frosted partitions, machine guards & MOP panels.",
     canonicalUrl: `${SITE_URL}/our-work`,
     openGraph: {
-      title: "Acrylic Sheet Projects & Work | Mahadev Plastic",
+      title: "Acrylic Sheet Fabrication Projects & Work | Mahadev Plastic",
       description:
         "Explore Mahadev Plastic's manufacturing portfolio: precision laser-cut retail displays, architectural diffusers, acoustic barriers, and luxury claddings.",
       url: `${SITE_URL}/our-work`,
-      image: `${SITE_URL}/images/home1.jpg`,
+      image: `${SITE_URL}/images/acrylic/acrylic-glazing-canopy-building.jpg`,
       type: "website",
     },
     aiOverviewHook:
@@ -203,16 +204,16 @@ export const PHASE_ONE_SEO: Record<string, PageSeoConfig> = {
         "optical clarity benefits of cell cast PMMA sheets",
       ],
     },
-    title: "Acrylic Sheet Guide & Technical Blog | Mahadev Plastic",
+    title: "Acrylic Sheets Guide & Technical Blog | Mahadev Plastic",
     description:
-      "Expert technical guides on acrylic sheet manufacturing, cell-casting grades, laser cutting fabrication tips, and interior design uses from Mahadev Plastic.",
+      "Expert acrylic sheets guide by Mahadev Plastic engineers: cast vs extruded PMMA, thickness charts, laser cutting tips & interior design applications.",
     canonicalUrl: `${SITE_URL}/blogs`,
     openGraph: {
-      title: "Acrylic Sheet Guide & Technical Blog | Mahadev Plastic",
+      title: "Acrylic Sheets Guide & Technical Blog | Mahadev Plastic",
       description:
         "Expert guides on acrylic sheet manufacturing, casting grades, laser fabrication tips, and interior design applications from Mahadev Plastic engineering team.",
       url: `${SITE_URL}/blogs`,
-      image: `${SITE_URL}/images/1.jpg`,
+      image: `${SITE_URL}/images/Acrylic-Sheets.jpg`,
       type: "website",
     },
     aiOverviewHook:
@@ -238,16 +239,16 @@ export const PHASE_ONE_SEO: Record<string, PageSeoConfig> = {
         "fast dispatch acrylic sheet supplier Maharashtra Gujarat",
       ],
     },
-    title: "Contact Acrylic Sheet Manufacturer | Mahadev Plastic",
+    title: "Contact Acrylic Sheet Manufacturer India | Mahadev",
     description:
-      "Get direct factory quotations for acrylic sheets. Contact Mahadev Plastic plant in Talasari, Maharashtra. Call +91 9987904482 or request wholesale bulk price.",
+      "Contact Mahadev Plastic, direct acrylic sheet manufacturer in Talasari, Maharashtra. Call +91 9987904482 for wholesale 8x4 factory quotes & sample kits.",
     canonicalUrl: `${SITE_URL}/contact-us`,
     openGraph: {
-      title: "Contact Acrylic Sheet Manufacturer | Mahadev Plastic",
+      title: "Contact Acrylic Sheet Manufacturer in India | Mahadev Plastic",
       description:
         "Get direct wholesale factory quotation for acrylic sheets. Contact Mahadev Plastic plant in Talasari, Maharashtra. Call +91 9987904482 or request online quote.",
       url: `${SITE_URL}/contact-us`,
-      image: `${SITE_URL}/images/about/facility-1.png`,
+      image: `${SITE_URL}/images/about/acrylic-sheet-manufacturing-plant-talasari.jpg`,
       type: "website",
     },
     aiOverviewHook:
@@ -279,14 +280,14 @@ export const PRODUCTS_SEO: Record<string, ProductSeoConfig> = {
         "bulk acrylic sheet factory price pan India delivery",
       ],
     },
-    title: "Acrylic Sheets Manufacturer in India | Mahadev Plastic",
+    title: "Acrylic Sheets Manufacturer in India – 8x4 | Mahadev",
     description:
-      "Mahadev Plastic is a leading acrylic sheets manufacturer in India supplying transparent, cast, frosted, fluorescent & MOP sheets at wholesale factory price.",
+      "Direct acrylic sheets manufacturer in India offering 1.5mm–25mm 8x4 ft cast, extruded, transparent, frosted, fluorescent & MOP sheets at wholesale price.",
     canonicalUrl: `${SITE_URL}/acrylic-sheets`,
     openGraph: {
-      title: "Acrylic Sheets Manufacturer in India | Mahadev Plastic",
+      title: "Acrylic Sheets Manufacturer in India – 8x4 | Mahadev Plastic",
       description:
-        "Mahadev Plastic manufactures comprehensive grades of acrylic sheets in India: transparent, cell cast, frosted, fluorescent & MOP with pan-India delivery.",
+        "Direct acrylic sheets manufacturer in India offering 1.5mm–25mm 8x4 ft cast, transparent, frosted, fluorescent & MOP sheets with pan-India delivery.",
       url: `${SITE_URL}/acrylic-sheets`,
       image: `${SITE_URL}/images/Acrylic-Sheets.jpg`,
       type: "website",
@@ -361,12 +362,12 @@ export const PRODUCTS_SEO: Record<string, ProductSeoConfig> = {
         "transparent acrylic protective partition sheets bulk supplier",
       ],
     },
-    title: "Acrylic Transparent Sheet Manufacturer | Mahadev Plastic",
+    title: "Acrylic Transparent Sheet Manufacturer India | Mahadev",
     description:
-      "Top acrylic transparent sheet manufacturer in India. 93% optical clarity, UV-stabilized, shatterproof cell-cast sheets in 1.8mm-30mm. Factory direct pricing.",
+      "Top acrylic transparent sheet manufacturer in India. 93% optical clarity, shatterproof UV-stabilized clear PMMA 8x4 sheets (1.8–30mm). Factory bulk price.",
     canonicalUrl: `${SITE_URL}/acrylic-transparent-sheet`,
     openGraph: {
-      title: "Acrylic Transparent Sheet Manufacturer | Mahadev Plastic",
+      title: "Acrylic Transparent Sheet Manufacturer in India | Mahadev Plastic",
       description:
         "Crystal-clear transparent acrylic sheets with 93% optical clarity and UV weatherability from Mahadev Plastic factory in Talasari, Maharashtra.",
       url: `${SITE_URL}/acrylic-transparent-sheet`,
@@ -438,9 +439,9 @@ export const PRODUCTS_SEO: Record<string, ProductSeoConfig> = {
         "chemical resistant cast acrylic sheet wholesale factory India",
       ],
     },
-    title: "Cast Acrylic Sheet Manufacturer in India | Mahadev Plastic",
+    title: "Cast Acrylic Sheet Manufacturer in India | Mahadev",
     description:
-      "Leading cast acrylic sheet manufacturer in India. Cell-cast PMMA sheets from 2mm to 50mm for laser cutting, chemical tanks, and CNC machining. Get factory quote.",
+      "Trusted cast acrylic sheet manufacturer in India. High-molecular cell-cast PMMA sheets (2mm–50mm) for CO2 laser cutting, CNC routing & chemical tanks.",
     canonicalUrl: `${SITE_URL}/cast-acrylic-sheet`,
     openGraph: {
       title: "Cast Acrylic Sheet Manufacturer in India | Mahadev Plastic",
@@ -515,12 +516,12 @@ export const PRODUCTS_SEO: Record<string, ProductSeoConfig> = {
         "custom color tinted frosted acrylic sheets manufacturer",
       ],
     },
-    title: "Frosted Acrylic Sheet Manufacturer | Mahadev Plastic",
+    title: "Frosted Acrylic Sheet Manufacturer in India | Mahadev",
     description:
-      "Premier frosted acrylic sheet manufacturer in India. Velvety matte satin finish, glare-free LED light diffusion & privacy partitions. Direct factory dispatch.",
+      "Leading frosted acrylic sheet manufacturer in India. Single & double-sided matte satin 8x4 sheets for glare-free LED diffusers & privacy office partitions.",
     canonicalUrl: `${SITE_URL}/frosted-acrylic-sheet`,
     openGraph: {
-      title: "Frosted Acrylic Sheet Manufacturer | Mahadev Plastic",
+      title: "Frosted Acrylic Sheet Manufacturer in India | Mahadev Plastic",
       description:
         "Velvety matte frosted acrylic sheets for glare-free LED lighting diffusers, office partitions, and privacy screens from Mahadev Plastic.",
       url: `${SITE_URL}/frosted-acrylic-sheet`,
@@ -592,12 +593,12 @@ export const PRODUCTS_SEO: Record<string, ProductSeoConfig> = {
         "fluorescent cast acrylic sheets for retail POP displays",
       ],
     },
-    title: "Fluorescent Acrylic Sheet Manufacturer | Mahadev Plastic",
+    title: "Fluorescent Acrylic Sheet Manufacturer India | Mahadev",
     description:
-      "India's premier fluorescent acrylic sheet manufacturer. Vibrant edge-glow luminous sheets in neon green, orange, pink & yellow. Perfect for retail POP displays.",
+      "Premier fluorescent acrylic sheet manufacturer in India. UV-reactive neon green, orange, pink & blue edge-glow 8x4 PMMA sheets for signage & POP displays.",
     canonicalUrl: `${SITE_URL}/fluorescent-acrylic-sheet`,
     openGraph: {
-      title: "Fluorescent Acrylic Sheet Manufacturer | Mahadev Plastic",
+      title: "Fluorescent Acrylic Sheet Manufacturer in India | Mahadev Plastic",
       description:
         "Luminous edge-glowing fluorescent acrylic sheets in neon green, orange, pink & blue for retail point-of-sale displays and modern signage by Mahadev Plastic.",
       url: `${SITE_URL}/fluorescent-acrylic-sheet`,
@@ -669,9 +670,9 @@ export const PRODUCTS_SEO: Record<string, ProductSeoConfig> = {
         "gold silver swirl MOP decorative acrylic panels India",
       ],
     },
-    title: "MOP Acrylic Sheet Manufacturer in India | Mahadev Plastic",
+    title: "MOP Acrylic Sheet Manufacturer in India | Mahadev",
     description:
-      "Exotic MOP (Mother of Pearl) acrylic sheet manufacturer in India. Iridescent pearlescent swirls for luxury temple mandirs, kitchen shutters & wall cladding.",
+      "Exotic MOP (Mother of Pearl) acrylic sheet manufacturer in India. Waterproof pearlescent marble-swirl 8x4 sheets for temple mandirs & modular kitchens.",
     canonicalUrl: `${SITE_URL}/mop-acrylic-sheet`,
     openGraph: {
       title: "MOP Acrylic Sheet Manufacturer in India | Mahadev Plastic",
@@ -730,14 +731,36 @@ export function generateProductSchema(slug: string) {
   if (!seo) return null;
 
   const isHub = slug === "acrylic-sheets";
+  const productData = getProductBySlug(slug);
+  const productName = productData ? productData.title : seo.title.split("|")[0].trim();
 
-  return {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
+  const mainNode = isHub
+    ? {
+        "@type": "CollectionPage",
+        "@id": `${seo.canonicalUrl}#collection`,
+        url: seo.canonicalUrl,
+        name: seo.title,
+        description: seo.description,
+        isPartOf: {
+          "@id": `${SITE_URL}/#website`,
+        },
+        mainEntity: {
+          "@type": "ItemList",
+          name: "Mahadev Plastic Acrylic Sheet Product Portfolio",
+          itemListElement: PRODUCTS.filter((p) => p.slug !== "acrylic-sheets").map((p, idx) => ({
+            "@type": "ListItem",
+            position: idx + 1,
+            name: p.title,
+            url: `${SITE_URL}/${p.slug}`,
+            description: p.shortDescription,
+          })),
+        },
+      }
+    : {
         "@type": "Product",
         "@id": `${seo.canonicalUrl}#product`,
-        name: seo.title.split("|")[0].trim(),
+        name: productName,
+        url: seo.canonicalUrl,
         image: seo.openGraph.image,
         description: seo.description,
         sku: seo.sku,
@@ -748,26 +771,23 @@ export function generateProductSchema(slug: string) {
         },
         manufacturer: {
           "@type": "Organization",
+          "@id": `${SITE_URL}/#organization`,
           name: "Mahadev Plastic",
           url: SITE_URL,
         },
         category: "Raw Materials > Polymers > Acrylic PMMA Sheets",
         material: "100% Virgin PMMA Monomer (Polymethyl Methacrylate)",
-        offers: {
-          "@type": "AggregateOffer",
-          priceCurrency: "INR",
-          lowPrice: seo.priceRange.low,
-          highPrice: seo.priceRange.high,
-          offerCount: "100",
-          priceValidUntil: "2026-12-31",
-          availability: "https://schema.org/InStock",
-          itemCondition: "https://schema.org/NewCondition",
-          seller: {
-            "@type": "Organization",
-            name: "Mahadev Plastic",
-          },
-        },
-      },
+        additionalProperty: (productData?.specifications || []).map((spec) => ({
+          "@type": "PropertyValue",
+          name: spec.label,
+          value: spec.value,
+        })),
+      };
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      mainNode,
       {
         "@type": "FAQPage",
         "@id": `${seo.canonicalUrl}#faq`,
@@ -808,7 +828,7 @@ export function generateProductSchema(slug: string) {
                 {
                   "@type": "ListItem",
                   position: 3,
-                  name: seo.title.split("|")[0].trim(),
+                  name: productName,
                   item: seo.canonicalUrl,
                 },
               ]),

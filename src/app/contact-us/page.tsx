@@ -50,13 +50,27 @@ export default function ContactUsPage() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["ContactPage", "LocalBusiness"],
+        "@type": "ContactPage",
         "@id": "https://mahadevplastic.com/contact-us#webpage",
         url: "https://mahadevplastic.com/contact-us",
         name: PHASE_ONE_SEO.contact.title,
         description: PHASE_ONE_SEO.contact.description,
+        isPartOf: {
+          "@id": "https://mahadevplastic.com/#website",
+        },
+        mainEntity: {
+          "@id": "https://mahadevplastic.com/#organization",
+        },
+      },
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://mahadevplastic.com/#organization",
+        name: "Mahadev Plastic",
+        url: "https://mahadevplastic.com",
+        image: PHASE_ONE_SEO.contact.openGraph.image,
         telephone: COMPANY_INFO.phone,
         email: COMPANY_INFO.email,
+        priceRange: "₹₹",
         address: {
           "@type": "PostalAddress",
           streetAddress: `${COMPANY_INFO.address.line1}, ${COMPANY_INFO.address.line2}`,
@@ -116,7 +130,7 @@ export default function ContactUsPage() {
               <div>
                 <span className="section-subtitle">Reach Our Team</span>
                 <h1 style={{ fontFamily: "var(--font-heading)", fontSize: "clamp(24px, 4vw, 36px)", fontWeight: 800, color: "var(--primary)", marginBottom: "16px" }}>
-                  Get In Touch With Us
+                  Contact Acrylic Sheet Manufacturer in India
                 </h1>
                 <p style={{ color: "var(--text-muted)", fontSize: "16px", lineHeight: 1.7 }}>
                   Have questions about our acrylic sheet specifications, custom thickness tolerances,
@@ -129,7 +143,7 @@ export default function ContactUsPage() {
                   <MapPin size={22} />
                 </div>
                 <div>
-                  <h3 className="contact-card-title">Plant &amp; Registered Office</h3>
+                  <h2 className="contact-card-title">Plant &amp; Registered Office</h2>
                   <p className="contact-card-text">
                     {COMPANY_INFO.address.full}
                   </p>
@@ -141,9 +155,9 @@ export default function ContactUsPage() {
                   <Phone size={22} />
                 </div>
                 <div>
-                  <h3 className="contact-card-title">Direct Telephone &amp; WhatsApp</h3>
+                  <h2 className="contact-card-title">Direct Telephone &amp; WhatsApp</h2>
                   <p className="contact-card-text">
-                    <a href={`tel:${COMPANY_INFO.phoneRaw}`} style={{ color: "var(--primary)", fontWeight: 700, fontSize: "17px" }}>
+                    <a href={`tel:+${COMPANY_INFO.phoneRaw}`} style={{ color: "var(--primary)", fontWeight: 700, fontSize: "17px" }}>
                       {COMPANY_INFO.phone}
                     </a>
                   </p>
@@ -158,7 +172,7 @@ export default function ContactUsPage() {
                   <Mail size={22} />
                 </div>
                 <div>
-                  <h3 className="contact-card-title">Email Inquiries</h3>
+                  <h2 className="contact-card-title">Email Inquiries</h2>
                   <p className="contact-card-text">
                     <a href={`mailto:${COMPANY_INFO.email}`} style={{ color: "var(--primary)", fontWeight: 600 }}>
                       {COMPANY_INFO.email}
@@ -175,7 +189,7 @@ export default function ContactUsPage() {
                   <Clock size={22} />
                 </div>
                 <div>
-                  <h3 className="contact-card-title">Working Hours</h3>
+                  <h2 className="contact-card-title">Working Hours</h2>
                   <p className="contact-card-text">
                     {COMPANY_INFO.workingDays}: {COMPANY_INFO.workingHours}
                   </p>

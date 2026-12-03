@@ -7,7 +7,7 @@ import JsonLd from "@/components/JsonLd";
 import { getPublicBlogs } from "@/lib/blogStorage";
 import { PHASE_ONE_SEO } from "@/data/seoData";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   title: {
@@ -71,7 +71,9 @@ export default function BlogsPage() {
           datePublished: post.publishedAt || post.createdAt,
           dateModified: post.updatedAt || post.createdAt,
           description: post.excerpt,
-          image: post.featuredImage,
+          image: post.featuredImage.startsWith("http")
+            ? post.featuredImage
+            : `https://mahadevplastic.com${post.featuredImage}`,
         })),
       },
       {
@@ -127,8 +129,11 @@ export default function BlogsPage() {
                       <img
                         src={post.featuredImage}
                         alt={post.featuredImageAlt || post.title}
+                        width={600}
+                        height={340}
                         className="blog-card-img"
                         loading="lazy"
+                        decoding="async"
                       />
                     </Link>
                   </div>

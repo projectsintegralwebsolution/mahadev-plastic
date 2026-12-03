@@ -8,7 +8,7 @@ import InquiryForm from "@/components/InquiryForm";
 import JsonLd from "@/components/JsonLd";
 import { getBlogBySlug, getPublicBlogs } from "@/lib/blogStorage";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -23,9 +23,12 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const resolvedParams = await params;
-  const post = getBlogBySlug(resolvedParams.slug, true);
+  const post = getBlogBySlug(resolvedParams.slug, false);
   if (!post) {
-    return { title: "Blog Post Not Found | Mahadev Plastic" };
+    return {
+      title: { absolute: "Blog Post Not Found | Mahadev Plastic" },
+      robots: { index: false, follow: true },
+    };
   }
 
   const title = post.metaTitle || `${post.title} | Mahadev Plastic`;
@@ -61,6 +64,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           alt: post.featuredImageAlt || post.title,
         },
       ],
+      locale: "en_IN",
       type: "article",
       publishedTime: post.publishedAt || post.createdAt,
       modifiedTime: post.updatedAt || post.createdAt,
@@ -94,6 +98,12 @@ export default async function BlogPostPage({ params }: Props) {
     { month: "long", day: "numeric", year: "numeric" }
   );
 
+  const plainTextWords = post.content
+    .replace(/<[^>]+>/g, " ")
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean).length;
+
   // Construct Structured Data Graph
   const schemaGraph: any[] = [
     {
@@ -106,6 +116,9 @@ export default async function BlogPostPage({ params }: Props) {
         : `https://mahadevplastic.com${post.featuredImage}`,
       datePublished: post.publishedAt || post.createdAt,
       dateModified: post.updatedAt || post.createdAt,
+      inLanguage: "en-IN",
+      wordCount: plainTextWords,
+      articleSection: post.category,
       mainEntityOfPage: {
         "@type": "WebPage",
         "@id": `https://mahadevplastic.com/blogs/${post.slug}`,
@@ -253,6 +266,9 @@ export default async function BlogPostPage({ params }: Props) {
             <img
               src={post.featuredImage}
               alt={post.featuredImageAlt || post.title}
+              width={900}
+              height={440}
+              fetchPriority="high"
               style={{ width: "100%", maxHeight: "440px", objectFit: "cover" }}
             />
           </div>

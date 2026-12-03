@@ -30,6 +30,7 @@ export const metadata: Metadata = {
     title: seo.openGraph.title,
     description: seo.openGraph.description,
     url: seo.openGraph.url,
+    siteName: "Mahadev Plastic",
     images: [
       {
         url: seo.openGraph.image,
@@ -38,6 +39,14 @@ export const metadata: Metadata = {
         alt: "Acrylic Transparent Sheet Manufacturer in India - Mahadev Plastic",
       },
     ],
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: seo.openGraph.title,
+    description: seo.openGraph.description,
+    images: [seo.openGraph.image],
   },
 };
 
@@ -71,7 +80,10 @@ export default function AcrylicTransparentSheetPage() {
                 <div style={{ marginBottom: "30px" }}>
                   <img
                     src={product.image}
-                    alt="Acrylic Transparent Sheet Manufactured by Mahadev Plastic"
+                    alt="Acrylic Transparent Sheet Manufacturer in India - 93% Optical Clarity PMMA by Mahadev Plastic"
+                    width={900}
+                    height={500}
+                    fetchPriority="high"
                     className="product-featured-img"
                   />
                 </div>
@@ -157,25 +169,25 @@ export default function AcrylicTransparentSheetPage() {
                 </p>
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", gap: "16px", marginTop: "16px" }}>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>1.5 mm – 2.5 mm (Thin Gauge)</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>1.5 mm – 2.5 mm (Thin Gauge)</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Certificate frames, artwork photo protection, poster snap frames, instrument cluster dials, and lightweight brochure pockets.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>3.0 mm – 4.5 mm (Standard Commercial)</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>3.0 mm – 4.5 mm (Standard Commercial)</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Countertop display stands, illuminated LED sign faceplates, cosmetic organizers, retail merchandising trays, and brochure stands.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>5.0 mm – 8.0 mm (Structural Retail)</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>5.0 mm – 8.0 mm (Structural Retail)</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Free-standing sneeze guards, office cubicle screens, luxury showcase vitrines, bakery display cabinets, and shelf dividers.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>10.0 mm – 25.0 mm (Heavy Architectural)</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>10.0 mm – 25.0 mm (Heavy Architectural)</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Architectural balustrade infills, luxury trophy blocks, museum display cases, cleanroom vision doors, and machine safety shields.
                     </p>
@@ -191,25 +203,25 @@ export default function AcrylicTransparentSheetPage() {
                 </p>
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", gap: "16px", marginTop: "16px" }}>
                   <div style={{ padding: "16px", backgroundColor: "#FFFFFF", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 8px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Flame Polishing Cut Edges</h4>
+                    <h3 style={{ margin: "0 0 8px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Flame Polishing Cut Edges</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       After scraping saw-cut edges with a cabinet scraper, swiftly pass an oxy-hydrogen micro-flame torch along the edge. The flame momentarily melts surface ridges, resulting in a glass-clear gloss.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#FFFFFF", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 8px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Capillary Solvent Bonding</h4>
+                    <h3 style={{ margin: "0 0 8px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Capillary Solvent Bonding</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Use methylene chloride-based acrylic solvent cement. Apply with a hypodermic needle syringe along joined seams; capillary action draws the liquid into the seam for an invisible, bubble-free chemical weld.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#FFFFFF", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 8px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Cleaning Without Crazing</h4>
+                    <h3 style={{ margin: "0 0 8px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Cleaning Without Crazing</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Never use window cleaning sprays containing ammonia, alcohol, or dry rough cloths. Clean only with a plush microfiber towel dampened with lukewarm water and a drop of neutral dish soap.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#FFFFFF", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 8px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Protective Film Handling</h4>
+                    <h3 style={{ margin: "0 0 8px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Protective Film Handling</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       All transparent sheets ship with heavy-duty PE film or thermoformable kraft paper. Keep the masking attached during CNC cutting and drilling; peel only after final on-site installation.
                     </p>
@@ -295,10 +307,14 @@ export default function AcrylicTransparentSheetPage() {
                   From high-end retail display vitrines and museum display cases to safety machine enclosures and corporate partitions, our clear acrylic sheets deliver dependable durability. See examples in our{" "}
                   <Link href="/our-work" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
                     fabrication portfolio
-                  </Link>{" "}
-                  or learn about our bulk supplies to{" "}
+                  </Link>
+                  , learn about our bulk supplies to{" "}
                   <Link href="/our-clients" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
                     commercial partners
+                  </Link>
+                  , or read our detailed guide on{" "}
+                  <Link href="/blogs/how-acrylic-sheets-are-becoming-a-preferred-alternative-to-glass-in-modern-applications" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
+                    why acrylic sheets are the preferred glass alternative
                   </Link>
                   .
                 </p>

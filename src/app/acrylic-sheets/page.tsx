@@ -30,6 +30,7 @@ export const metadata: Metadata = {
     title: seo.openGraph.title,
     description: seo.openGraph.description,
     url: seo.openGraph.url,
+    siteName: "Mahadev Plastic",
     images: [
       {
         url: seo.openGraph.image,
@@ -38,6 +39,14 @@ export const metadata: Metadata = {
         alt: "Acrylic Sheets Manufacturer in India - Mahadev Plastic",
       },
     ],
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: seo.openGraph.title,
+    description: seo.openGraph.description,
+    images: [seo.openGraph.image],
   },
 };
 
@@ -69,8 +78,11 @@ export default function AcrylicSheetsPage() {
 
                 <div style={{ marginBottom: "30px" }}>
                   <img
-                    src="/images/Acrylic-Sheets.jpg"
-                    alt="Acrylic Sheets Range Manufactured by Mahadev Plastic"
+                    src="/images/Acrylic-Sheets.webp?v=2"
+                    alt="Acrylic Sheets Manufacturer in India - 8x4 ft Virgin PMMA Range by Mahadev Plastic"
+                    width={900}
+                    height={500}
+                    fetchPriority="high"
                     className="product-featured-img"
                   />
                 </div>
@@ -140,7 +152,11 @@ export default function AcrylicSheetsPage() {
                       <div style={{ height: "180px", overflow: "hidden" }}>
                         <img
                           src={prod.image}
-                          alt={prod.title}
+                          alt={`${prod.title} Manufacturer in India - Mahadev Plastic`}
+                          width={400}
+                          height={180}
+                          loading="lazy"
+                          decoding="async"
                           style={{ width: "100%", height: "100%", objectFit: "cover" }}
                         />
                       </div>
@@ -273,25 +289,25 @@ export default function AcrylicSheetsPage() {
                 </p>
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", gap: "16px", marginTop: "16px" }}>
                   <div style={{ padding: "16px", backgroundColor: "#FFFFFF", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 8px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>CO2 Laser Cutting</h4>
+                    <h3 style={{ margin: "0 0 8px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>CO2 Laser Cutting</h3>
                     <p style={{ margin: 0, fontSize: "13.5px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Use 80W–150W CO2 laser tubes with low air assist for cast acrylic to yield flame-polished, mirror-smooth perimeter edges without secondary buffing.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#FFFFFF", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 8px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>CNC Routing &amp; Milling</h4>
+                    <h3 style={{ margin: "0 0 8px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>CNC Routing &amp; Milling</h3>
                     <p style={{ margin: 0, fontSize: "13.5px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Employ single-flute solid carbide upward-spiral O-flute bits. Maintain spindle speeds between 18,000–22,000 RPM with steady feed rates to clear chips without chip re-welding.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#FFFFFF", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 8px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>Drilling &amp; Hole Making</h4>
+                    <h3 style={{ margin: "0 0 8px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>Drilling &amp; Hole Making</h3>
                     <p style={{ margin: 0, fontSize: "13.5px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Use acrylic-specific drill bits with a 60° to 90° included point angle and zero or negative rake angle to prevent bottom-breakout chipping. Always back the sheet with hardwood.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#FFFFFF", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 8px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>Flame &amp; Diamond Polishing</h4>
+                    <h3 style={{ margin: "0 0 8px 0", fontSize: "15px", fontWeight: 700, color: "var(--primary)" }}>Flame &amp; Diamond Polishing</h3>
                     <p style={{ margin: 0, fontSize: "13.5px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       For saw-cut edges, scrape flat with a cabinet scraper or sand with 400–1200 grit wet sandpaper, followed by a swift pass of an oxy-hydrogen flame or high-speed muslin buffing wheel.
                     </p>
@@ -344,10 +360,18 @@ export default function AcrylicSheetsPage() {
                   Our acrylic sheets are supplied across India for leading commercial applications. Review our real-world case studies in our{" "}
                   <Link href="/our-work" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
                     fabrication project showcase
-                  </Link>{" "}
-                  or explore our{" "}
+                  </Link>
+                  , explore our{" "}
                   <Link href="/our-clients" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
                     client partner sectors
+                  </Link>
+                  , or read our engineering guides on{" "}
+                  <Link href="/blogs/choosing-the-right-acrylic-sheet-thickness-for-different-industrial-and-commercial-uses" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
+                    acrylic sheet thickness selection
+                  </Link>{" "}
+                  and{" "}
+                  <Link href="/blogs/acrylic-sheet-manufacturing-process-from-raw-material-to-finished-sheet-quality" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
+                    cell-cast PMMA manufacturing
                   </Link>
                   . From precision CNC routing and CO2 laser cutting to thermal line bending and vacuum forming, our acrylic sheets ensure smooth edge finishes with zero crazing. Every production batch undergoes strict thickness tolerance verification, optical transmittance testing, and surface scratch inspection before shipment in protective export packaging.
                 </p>

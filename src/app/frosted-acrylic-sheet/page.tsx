@@ -30,6 +30,7 @@ export const metadata: Metadata = {
     title: seo.openGraph.title,
     description: seo.openGraph.description,
     url: seo.openGraph.url,
+    siteName: "Mahadev Plastic",
     images: [
       {
         url: seo.openGraph.image,
@@ -38,6 +39,14 @@ export const metadata: Metadata = {
         alt: "Frosted Acrylic Sheet Manufacturer in India - Mahadev Plastic",
       },
     ],
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: seo.openGraph.title,
+    description: seo.openGraph.description,
+    images: [seo.openGraph.image],
   },
 };
 
@@ -71,7 +80,10 @@ export default function FrostedAcrylicSheetPage() {
                 <div style={{ marginBottom: "30px" }}>
                   <img
                     src={product.image}
-                    alt="Frosted Acrylic Sheet Manufactured by Mahadev Plastic"
+                    alt="Frosted Acrylic Sheet Manufacturer in India - Matte Satin PMMA by Mahadev Plastic"
+                    width={900}
+                    height={500}
+                    fetchPriority="high"
                     className="product-featured-img"
                   />
                 </div>
@@ -159,25 +171,25 @@ export default function FrostedAcrylicSheetPage() {
                 </p>
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", gap: "16px", marginTop: "16px" }}>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>LED Diode Hot-Spot Elimination</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>LED Diode Hot-Spot Elimination</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Micro-textured surface scatters directional LED beam angles evenly, transforming harsh pinpoint diodes into a continuous, soothing surface glow.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Optimal Distance-to-Pitch Ratio</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Optimal Distance-to-Pitch Ratio</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Maintain a minimum distance of 30 mm to 50 mm between the LED module and the diffuser sheet to ensure 100% uniform light dispersion across the panel.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Thermoforming Textured Panels</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Thermoforming Textured Panels</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Cell-cast frosted acrylic retains its satin texture even during curve bending and vacuum thermoforming, making it ideal for curved architectural lighting troughs.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Cleaning &amp; Maintenance Care</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Cleaning &amp; Maintenance Care</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Clean with mild soapy water or antistatic plastic cleaner using a clean microfiber cloth. Never use abrasive scouring pads which could polish out the matte texture.
                     </p>
@@ -227,10 +239,14 @@ export default function FrostedAcrylicSheetPage() {
                   Our frosted acrylic sheets are installed nationwide across executive corporate offices, hospital partition dividers, luxury retail cosmetics counters, and modern residential doors. Inspect real installations in our{" "}
                   <Link href="/our-work" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
                     project portfolio
-                  </Link>{" "}
-                  or explore our{" "}
+                  </Link>
+                  , explore our{" "}
                   <Link href="/our-clients" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
                     commercial client sectors
+                  </Link>
+                  , or read our guide on{" "}
+                  <Link href="/blogs/acrylic-sheets-in-interior-design-creating-modern-spaces-with-lightweight-decorative-materials" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
+                    acrylic sheets in modern interior design
                   </Link>
                   .
                 </p>

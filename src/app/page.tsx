@@ -52,7 +52,7 @@ export default function HomePage() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["Organization", "LocalBusiness", "Manufacturer"],
+        "@type": ["Organization", "LocalBusiness"],
         "@id": "https://mahadevplastic.com/#organization",
         name: "Mahadev Plastic",
         url: "https://mahadevplastic.com",
@@ -66,6 +66,14 @@ export default function HomePage() {
           "Premier B2B acrylic sheet manufacturer in India producing optical-grade transparent, cell cast, frosted, fluorescent, and decorative MOP acrylic sheets for industrial and commercial applications.",
         telephone: COMPANY_INFO.phone,
         email: COMPANY_INFO.email,
+        priceRange: "₹₹",
+        contactPoint: {
+          "@type": "ContactPoint",
+          telephone: COMPANY_INFO.phone,
+          contactType: "sales",
+          areaServed: "IN",
+          availableLanguage: ["English", "Hindi", "Gujarati", "Marathi"],
+        },
         address: {
           "@type": "PostalAddress",
           streetAddress: `${COMPANY_INFO.address.line1}, ${COMPANY_INFO.address.line2}`,
@@ -95,10 +103,11 @@ export default function HomePage() {
           "Optical Grade Acrylic Glazing",
           "Laser Cut Grade Acrylic",
         ],
-        areaServed: {
-          "@type": "Country",
-          name: "India",
-        },
+        areaServed: [
+          { "@type": "Country", name: "India" },
+          { "@type": "State", name: "Maharashtra" },
+          { "@type": "State", name: "Gujarat" },
+        ],
       },
       {
         "@type": "WebSite",
@@ -154,14 +163,21 @@ export default function HomePage() {
             <div>
               <span className="section-subtitle">trusted acrylic sheet manufacturer since day one</span>
               <h2 className="section-title">
-                At Mahadev Plastic, we are a leading acrylic sheet manufacturer in India...
+                Leading Acrylic Sheet Manufacturer in India with 100% Virgin PMMA
               </h2>
               <p className="section-desc" style={{ textAlign: "justify" }}>
-                combining state-of-the-art cell casting technology, skilled chemical workmanship, and rigorous optical
+                At Mahadev Plastic, we combine state-of-the-art cell casting technology, skilled chemical workmanship, and rigorous optical
                 testing to engineer acrylic sheets that deliver peerless transparency, mechanical strength, and weather
                 resilience. Every single sheet is manufactured exclusively from 100% virgin grade Methyl Methacrylate (MMA)
-                monomer, guaranteeing superior UV stability, crack resistance, and dependable performance for demanding
-                architectural, signage, and industrial fabrication projects across India.
+                monomer, guaranteeing superior UV stability, crack resistance, and dependable performance for{" "}
+                <Link href="/our-work" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
+                  architectural, signage, and industrial fabrication projects
+                </Link>{" "}
+                and{" "}
+                <Link href="/our-clients" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
+                  500+ commercial B2B clients across India
+                </Link>
+                .
               </p>
 
               <div className="about-features-list">
@@ -430,7 +446,11 @@ export default function HomePage() {
                   <div>
                     <h3 className="why-point-title">Dedicated Technical Support</h3>
                     <p className="why-point-desc">
-                      Our material specialists guide you on fabrication, laser cutting parameters, and adhesive selection for flawless results.
+                      Our material specialists guide you on fabrication, laser cutting parameters, and adhesive selection — explore our{" "}
+                      <Link href="/blogs" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
+                        technical acrylic sheet guides
+                      </Link>{" "}
+                      for detailed workshop charts.
                     </p>
                   </div>
                 </div>

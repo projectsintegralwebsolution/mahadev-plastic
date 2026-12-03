@@ -17,7 +17,7 @@ export default function BreadcrumbBanner({ title, items }: BreadcrumbBannerProps
     <div className="page-banner">
       <div className="page-banner-overlay" />
       <div className="container page-banner-content">
-        <h1 className="page-banner-title">{title}</h1>
+        <div className="page-banner-title">{title}</div>
         <div className="breadcrumb-trail">
           <Link href="/">Home</Link>
           {items.map((item, idx) => (

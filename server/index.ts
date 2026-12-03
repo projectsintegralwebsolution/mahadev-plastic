@@ -348,58 +348,33 @@ async function main() {
     server.post("/api/inquiry", handleInquiry);
     server.post("/api/contact", handleInquiry);
 
-    // Serve static public assets
-    server.use(express.static(path.join(process.cwd(), "public")));
-
-    const GTAG_SNIPPET = `<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-NZCV3S3911"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-NZCV3S3911');
-</script>
-`;
-
-    // Ensure Google tag is in <head> for any dynamic HTML response
+    // Canonical host (www -> non-www) and trailing-slash 301 normalization for SEO
     server.use((req: Request, res: Response, next: NextFunction) => {
-      const originalWrite = res.write;
-      const originalEnd = res.end;
-      let injected = false;
-
-      res.write = function (chunk: any, encoding?: any, callback?: any): any {
-        if (!injected && chunk) {
-          try {
-            const str = Buffer.isBuffer(chunk) ? chunk.toString("utf8") : String(chunk);
-            if (str.includes("<head>") && !str.includes("G-NZCV3S3911")) {
-              injected = true;
-              res.removeHeader("content-length");
-              const modified = str.replace("<head>", "<head>" + GTAG_SNIPPET);
-              return originalWrite.call(this, Buffer.isBuffer(chunk) ? Buffer.from(modified, "utf8") : modified, encoding, callback);
-            }
-          } catch (_err) {}
-        }
-        return originalWrite.apply(this, arguments as any);
-      };
-
-      res.end = function (chunk?: any, encoding?: any, callback?: any): any {
-        if (!injected && chunk) {
-          try {
-            const str = Buffer.isBuffer(chunk) ? chunk.toString("utf8") : String(chunk);
-            if (str.includes("<head>") && !str.includes("G-NZCV3S3911")) {
-              injected = true;
-              res.removeHeader("content-length");
-              const modified = str.replace("<head>", "<head>" + GTAG_SNIPPET);
-              return originalEnd.call(this, Buffer.isBuffer(chunk) ? Buffer.from(modified, "utf8") : modified, encoding, callback);
-            }
-          } catch (_err) {}
-        }
-        return originalEnd.apply(this, arguments as any);
-      };
-
-      next();
+      const host = req.headers.host || "";
+      if (host.startsWith("www.")) {
+        const canonicalHost = host.replace(/^www\./, "");
+        return res.redirect(301, `https://${canonicalHost}${req.originalUrl}`);
+      }
+      if (
+        req.method === "GET" &&
+        req.path.length > 1 &&
+        req.path.endsWith("/") &&
+        !req.path.startsWith("/api/") &&
+        !req.path.startsWith("/_next/")
+      ) {
+        const query = req.url.slice(req.path.length);
+        return res.redirect(301, `${req.path.slice(0, -1)}${query}`);
+      }
+      return next();
     });
+
+    // Serve static public assets with 30-day cache headers for Core Web Vitals
+    server.use(
+      express.static(path.join(process.cwd(), "public"), {
+        maxAge: "30d",
+        etag: true,
+      })
+    );
 
     // Delegate all other routes to Next.js handler
     server.all("*", (req: Request, res: Response) => {

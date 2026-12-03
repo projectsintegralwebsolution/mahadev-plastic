@@ -30,6 +30,7 @@ export const metadata: Metadata = {
     title: seo.openGraph.title,
     description: seo.openGraph.description,
     url: seo.openGraph.url,
+    siteName: "Mahadev Plastic",
     images: [
       {
         url: seo.openGraph.image,
@@ -38,6 +39,14 @@ export const metadata: Metadata = {
         alt: "MOP Acrylic Sheet Manufacturer in India - Mahadev Plastic",
       },
     ],
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: seo.openGraph.title,
+    description: seo.openGraph.description,
+    images: [seo.openGraph.image],
   },
 };
 
@@ -71,7 +80,10 @@ export default function MOPAcrylicSheetPage() {
                 <div style={{ marginBottom: "30px" }}>
                   <img
                     src={product.image}
-                    alt="MOP Acrylic Sheet Manufactured by Mahadev Plastic"
+                    alt="MOP Acrylic Sheet Manufacturer in India - Mother of Pearl Decorative PMMA by Mahadev Plastic"
+                    width={900}
+                    height={500}
+                    fetchPriority="high"
                     className="product-featured-img"
                   />
                 </div>
@@ -164,25 +176,25 @@ export default function MOPAcrylicSheetPage() {
                 </p>
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", gap: "16px", marginTop: "16px" }}>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Neutral-Cure Adhesive Only</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Neutral-Cure Adhesive Only</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Mount sheets using transparent neutral-cure RTV silicone or specialized solvent-free contact adhesives. Avoid acidic silicone adhesives which release acetic acid and damage the pearl pigment backing.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>45° Edge Chamfering &amp; Miters</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>45° Edge Chamfering &amp; Miters</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       For mandir pillars, cabinet doors, and wall outside corners, miter sheet edges at 45° using a fine-tooth carbide blade (80–100 teeth) for continuous, wrap-around pearlescent grain alignment.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Thermal Expansion Clearance</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Thermal Expansion Clearance</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Allow a 1.5 mm to 2.0 mm expansion gap along perimeter edges when fitting panels into aluminum or wooden framing channels to accommodate natural ambient temperature changes.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Puja Room &amp; Mandir Care</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Puja Room &amp; Mandir Care</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       The non-porous PMMA surface resists turmeric, kumkum, and oil stains. Simply wipe clean with a damp cotton cloth. Never use steel wool or harsh chemical scouring detergents.
                     </p>
@@ -191,12 +203,16 @@ export default function MOPAcrylicSheetPage() {
               </div>
 
               <div className="product-content-block">
-                <h2>Craftsmanship &amp; Fabrication Advantages</h2>
+                <h2>MOP Acrylic Shade Palette, Wholesale Supply &amp; Pan-India Dispatch</h2>
                 <p>
-                  Our MOP sheets can be cleanly cut with standard carbide saw blades, CNC routers, or laser cutters, and thermoformed into gentle curves without surface crazing or color fading. They provide seamless edge bonding and wipe-clean maintenance using mild soapy water.
+                  Mahadev Plastic casts Mother of Pearl (MOP) acrylic sheets in sought-after architectural shades including Classic White Pearl, Gold Swirl MOP, Silver Pearl, Champagne Marble, and Deep Charcoal Pearlescent. Because every batch is cast in-house at our Talasari, Maharashtra plant, interior contractors and modular kitchen manufacturers receive matched grain continuity across bulk orders of 8ft × 4ft panels.
                 </p>
                 <p>
-                  For interior carpentry and architectural cladding, MOP decorative panels are typically mounted over calibrated plywood, WPC, or MDF substrates using neutral-cure silicone adhesives to avoid backing discoloration. Consecutive sheets from the same casting run feature harmonized pearlescent swirl flows, allowing contractors to create seamless, continuous vein patterns across extensive mandir temple backdrops, luxury kitchen cabinet shutters, and boutique reception backings. Available in 8ft × 4ft (2440 × 1220 mm) dimensions with thicknesses from 2.5 mm to 6.0 mm.
+                  Explore how Indian architects combine pearlescent MOP slabs with satin diffusers in our guide to{" "}
+                  <Link href="/blogs/acrylic-sheets-in-interior-design-creating-modern-spaces-with-lightweight-decorative-materials" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
+                    acrylic sheets in modern interior design
+                  </Link>
+                  .
                 </p>
               </div>
 

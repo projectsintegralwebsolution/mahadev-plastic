@@ -36,7 +36,7 @@ export const metadata: Metadata = {
       },
     ],
     locale: "en_IN",
-    type: "article",
+    type: "website",
   },
   twitter: {
     card: "summary_large_image",
@@ -60,7 +60,8 @@ export default function AboutUsPage() {
           "@id": "https://mahadevplastic.com/#website",
         },
         about: {
-          "@type": ["Organization", "Manufacturer"],
+          "@type": "Organization",
+          "@id": "https://mahadevplastic.com/#organization",
           name: "Mahadev Plastic",
           url: "https://mahadevplastic.com",
           foundingLocation: {
@@ -128,9 +129,9 @@ export default function AboutUsPage() {
 
             <div>
               <span className="section-subtitle">Who We Are</span>
-              <h2 className="section-title">
-                Delivering Excellence in Acrylic Engineering &amp; Manufacturing
-              </h2>
+              <h1 className="section-title">
+                India&apos;s Trusted Acrylic Sheet Manufacturing Company
+              </h1>
               <p className="section-desc">
                 <strong>Mahadev Plastic</strong> is a pioneer and trusted leader in the manufacturing and
                 distribution of high-performance acrylic sheets across India. Operating from our advanced

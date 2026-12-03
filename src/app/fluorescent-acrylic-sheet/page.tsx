@@ -30,6 +30,7 @@ export const metadata: Metadata = {
     title: seo.openGraph.title,
     description: seo.openGraph.description,
     url: seo.openGraph.url,
+    siteName: "Mahadev Plastic",
     images: [
       {
         url: seo.openGraph.image,
@@ -38,6 +39,14 @@ export const metadata: Metadata = {
         alt: "Fluorescent Acrylic Sheet Manufacturer in India - Mahadev Plastic",
       },
     ],
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: seo.openGraph.title,
+    description: seo.openGraph.description,
+    images: [seo.openGraph.image],
   },
 };
 
@@ -71,7 +80,10 @@ export default function FluorescentAcrylicSheetPage() {
                 <div style={{ marginBottom: "30px" }}>
                   <img
                     src={product.image}
-                    alt="Fluorescent Acrylic Sheet Manufactured by Mahadev Plastic"
+                    alt="Fluorescent Acrylic Sheet Manufacturer in India - Edge Glow Neon PMMA by Mahadev Plastic"
+                    width={900}
+                    height={500}
+                    fetchPriority="high"
                     className="product-featured-img"
                   />
                 </div>
@@ -165,25 +177,25 @@ export default function FluorescentAcrylicSheetPage() {
                 </p>
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", gap: "16px", marginTop: "16px" }}>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Laser Cutting Edge Quality</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Laser Cutting Edge Quality</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       CO2 laser cutting instantly flame-polishes the cut edge, allowing total internal light to escape with zero diffusion loss. Always ensure correct focus to prevent diagonal striations.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Engraving Depth for Logos</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Engraving Depth for Logos</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Shallow raster engraving of 0.3 mm to 0.6 mm captures internal light effectively. Deeper engraving is unnecessary and can reduce mechanical flexural strength.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Diamond Edge Buffing for Saw Cuts</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Diamond Edge Buffing for Saw Cuts</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       If sheets are cut on table saws or CNC routers, edge-scrape and polish with a cotton buffing wheel and aluminum oxide compound to restore full light emission.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Solvent Cementing Precautions</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Solvent Cementing Precautions</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       When assembling 3D letter boxes or display boxes, apply thin solvent cement with capillary action. Avoid excess run-off which can cloud the fluorescent dye along the seam.
                     </p>
@@ -192,12 +204,16 @@ export default function FluorescentAcrylicSheetPage() {
               </div>
 
               <div className="product-content-block">
-                <h2>Laser Engraving &amp; Fabrication Characteristics</h2>
+                <h2>Wholesale Bulk Supply, Custom Sizes &amp; UV Blacklight Performance</h2>
                 <p>
-                  When fluorescent acrylic is laser engraved or CNC routed, the surface disruption redirects internal light upward through the etched contours. This causes vector brand lettering and logos to radiate with the same brilliant luminescence as the sheet edges.
+                  As a direct fluorescent acrylic sheet manufacturer in India, Mahadev Plastic maintains ready wholesale inventory across Neon Green, Electric Orange, Hot Pink, Radiant Red, Luminous Yellow, and Vivid Blue in standard 8ft × 4ft (2440 × 1220 mm) and 6ft × 4ft formats. Custom cut-to-size panels and bulk project dispatches are packed with scratch-resistant protective masking for safe pan-India transit from our Talasari, Maharashtra facility.
                 </p>
                 <p>
-                  During CO2 laser cutting, the material cuts cleanly with flame-polished perimeter edges that preserve internal light transmission without edge crazing. For retail display fabricators, these sheets can be thermoformed or line-bent at 150°C to 165°C into self-illuminating POP brochure holders, cosmetic display risers, and curved lighting fixtures. Our fluorescent grades are manufactured in standard 8ft × 4ft (2440 × 1220 mm) dimensions across vibrant shades including Neon Green, Electric Orange, Radiant Red, Luminous Yellow, Vivid Blue, and Hot Pink in 2.0 mm to 6.0 mm thicknesses.
+                  Because our UV-reactive fluorescent cast acrylic sheets are compounded with light-fast organic fluorophores, they maintain brilliant edge luminescence under retail spotlights, natural daylight, and 365nm–395nm blacklight fixtures without premature color fading. Learn more design strategies in our guide on{" "}
+                  <Link href="/blogs/edge-glow-acrylic-sheet-led-signage-designs" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
+                    edge-glow fluorescent acrylic sheets for modern LED signage
+                  </Link>
+                  .
                 </p>
               </div>
 

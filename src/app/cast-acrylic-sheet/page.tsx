@@ -30,6 +30,7 @@ export const metadata: Metadata = {
     title: seo.openGraph.title,
     description: seo.openGraph.description,
     url: seo.openGraph.url,
+    siteName: "Mahadev Plastic",
     images: [
       {
         url: seo.openGraph.image,
@@ -38,6 +39,14 @@ export const metadata: Metadata = {
         alt: "Cast Acrylic Sheet Manufacturer in India - Mahadev Plastic",
       },
     ],
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: seo.openGraph.title,
+    description: seo.openGraph.description,
+    images: [seo.openGraph.image],
   },
 };
 
@@ -71,7 +80,10 @@ export default function CastAcrylicSheetPage() {
                 <div style={{ marginBottom: "30px" }}>
                   <img
                     src={product.image}
-                    alt="Cast Acrylic Sheet Manufactured by Mahadev Plastic"
+                    alt="Cast Acrylic Sheet Manufacturer in India - Cell Cast PMMA Sheets by Mahadev Plastic"
+                    width={900}
+                    height={500}
+                    fetchPriority="high"
                     className="product-featured-img"
                   />
                 </div>
@@ -167,25 +179,25 @@ export default function CastAcrylicSheetPage() {
                 </p>
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", gap: "16px", marginTop: "16px" }}>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>CNC Routing Tooling</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>CNC Routing Tooling</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Use solid carbide single-flute upward spiral O-flute cutters. Spindle speeds: 18,000–22,000 RPM at a feed rate of 2.5–4.5 m/min. Maintain upward chip evacuation to prevent chip packing.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Laser Cutting &amp; Engraving</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Laser Cutting &amp; Engraving</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Cut with low air assist (0.5–1.0 bar) for mirror-polished cut edges. For surface raster engraving, cell cast turns a frosted bright white, creating exceptional typographic contrast.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Drilling Deep Holes</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Drilling Deep Holes</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Modify drill bits to a 60°–80° tip with a 0°–5° negative rake angle. Use a peck drilling cycle with water or water-soluble coolant for sheets exceeding 10 mm thickness.
                     </p>
                   </div>
                   <div style={{ padding: "16px", backgroundColor: "#F8FAFC", border: "1px solid var(--border-light)", borderRadius: "var(--radius-sm)" }}>
-                    <h4 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Thermoforming &amp; Bending</h4>
+                    <h3 style={{ margin: "0 0 6px 0", fontSize: "14.5px", fontWeight: 700, color: "var(--primary)" }}>Thermoforming &amp; Bending</h3>
                     <p style={{ margin: 0, fontSize: "13px", color: "var(--text-muted)", lineHeight: 1.6 }}>
                       Pre-dry sheets in an air-circulating oven at 75°C–80°C (1 hour per mm of thickness) if stored in high humidity, then heat uniformly to 160°C–180°C for smooth vacuum forming.
                     </p>
@@ -235,10 +247,14 @@ export default function CastAcrylicSheetPage() {
                   Our cell cast acrylic sheets are deployed across India in heavy-duty machine shields, architectural canopy domes, chemical observation ports, and illuminated 3D channel signage. Review our{" "}
                   <Link href="/our-work" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
                     completed industrial projects
-                  </Link>{" "}
-                  or explore our{" "}
+                  </Link>
+                  , explore our{" "}
                   <Link href="/our-clients" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
                     commercial client sectors
+                  </Link>
+                  , or read our full technical comparison of{" "}
+                  <Link href="/blogs/cast-acrylic-vs-extruded-acrylic-sheets-understanding-the-key-differences" style={{ color: "var(--primary)", fontWeight: 600, textDecoration: "underline" }}>
+                    cast acrylic vs extruded acrylic sheets
                   </Link>
                   .
                 </p>

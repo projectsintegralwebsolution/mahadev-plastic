@@ -4,8 +4,13 @@ import BreadcrumbBanner from "@/components/BreadcrumbBanner";
 import { COMPANY_INFO } from "@/data/company";
 
 export const metadata: Metadata = {
-  title: "Disclaimer | Mahadev Plastic",
+  title: {
+    absolute: "Disclaimer | Mahadev Plastic",
+  },
   description: "Read the official legal disclaimer and limitation of liability for Mahadev Plastic website content and specifications.",
+  alternates: {
+    canonical: "https://mahadevplastic.com/disclaimer",
+  },
 };
 
 export default function DisclaimerPage() {

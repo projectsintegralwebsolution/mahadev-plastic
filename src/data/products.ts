@@ -100,7 +100,8 @@ export const PRODUCTS: Product[] = [
       { label: "Light Transmission", value: "93%" },
       { label: "Surface Hardness", value: "M-100 Rockwell Scale" },
       { label: "Heat Deflection Temp", value: "95°C - 100°C" },
-      { label: "UV Resistance", value: "10-Year Anti-Yellowing Warranty" }
+      { label: "UV Resistance", value: "10-Year Anti-Yellowing Warranty" },
+      { label: "Indicative Factory Price", value: "₹160 – ₹6,200 (Based on thickness & bulk order)" }
     ]
   },
   {
@@ -136,7 +137,8 @@ export const PRODUCTS: Product[] = [
       { label: "Thicknesses", value: "2.0 mm, 2.8 mm, 3.0 mm, 4.0 mm, 5.0 mm, 6.0 mm" },
       { label: "Sheet Dimensions", value: "1220 x 2440 mm (4 x 8 ft), 1220 x 1830 mm" },
       { label: "Luminescence", value: "Ambient Edge-Glow & UV Active" },
-      { label: "Workability", value: "Laser Cut, CNC Route, Heat Bend" }
+      { label: "Workability", value: "Laser Cut, CNC Route, Heat Bend" },
+      { label: "Indicative Factory Price", value: "₹210 – ₹5,800 (Based on thickness & bulk order)" }
     ]
   },
   {
@@ -172,7 +174,8 @@ export const PRODUCTS: Product[] = [
       { label: "Thickness Range", value: "2.5 mm, 3.0 mm, 4.0 mm, 5.0 mm, 6.0 mm" },
       { label: "Sheet Size", value: "8ft x 4ft (2440 x 1220 mm)" },
       { label: "Surface", value: "Glossy Pearlescent / Satin" },
-      { label: "Durability", value: "100% Moisture Proof & Stain Resistant" }
+      { label: "Durability", value: "100% Moisture Proof & Stain Resistant" },
+      { label: "Indicative Factory Price", value: "₹350 – ₹8,500 (Based on thickness & bulk order)" }
     ]
   },
   {
@@ -209,7 +212,8 @@ export const PRODUCTS: Product[] = [
       { label: "Sheet Sizes", value: "1220 x 2440 mm, 2000 x 3000 mm" },
       { label: "Tensile Strength", value: "75 MPa" },
       { label: "Flexural Modulus", value: "3200 MPa" },
-      { label: "Service Temperature", value: "-40°C to +80°C" }
+      { label: "Service Temperature", value: "-40°C to +80°C" },
+      { label: "Indicative Factory Price", value: "₹180 – ₹9,500 (Based on thickness & bulk order)" }
     ]
   },
   {
@@ -245,7 +249,8 @@ export const PRODUCTS: Product[] = [
       { label: "Available Colors", value: "Frosted Clear, Opal White, Frosted Smoked, Custom Pastels" },
       { label: "Thickness Options", value: "2.0 mm to 15 mm" },
       { label: "Sheet Dimensions", value: "1220 x 2440 mm (4 x 8 ft)" },
-      { label: "Light Transmission", value: "50% - 75% (Depending on opacity)" }
+      { label: "Light Transmission", value: "50% - 75% (Depending on opacity)" },
+      { label: "Indicative Factory Price", value: "₹190 – ₹6,800 (Based on thickness & bulk order)" }
     ]
   }
 ];

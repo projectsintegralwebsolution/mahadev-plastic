@@ -777,11 +777,28 @@ export function generateProductSchema(slug: string) {
         },
         category: "Raw Materials > Polymers > Acrylic PMMA Sheets",
         material: "100% Virgin PMMA Monomer (Polymethyl Methacrylate)",
-        additionalProperty: (productData?.specifications || []).map((spec) => ({
-          "@type": "PropertyValue",
-          name: spec.label,
-          value: spec.value,
-        })),
+        offers: {
+          "@type": "AggregateOffer",
+          url: seo.canonicalUrl,
+          priceCurrency: "INR",
+          lowPrice: seo.priceRange.low,
+          highPrice: seo.priceRange.high,
+          offerCount: "10",
+          availability: "https://schema.org/InStock",
+          itemCondition: "https://schema.org/NewCondition",
+          seller: {
+            "@type": "Organization",
+            "@id": `${SITE_URL}/#organization`,
+            name: "Mahadev Plastic",
+          },
+        },
+        additionalProperty: (productData?.specifications || [])
+          .filter((spec) => !spec.label.toLowerCase().includes("price"))
+          .map((spec) => ({
+            "@type": "PropertyValue",
+            name: spec.label,
+            value: spec.value,
+          })),
       };
 
   return {
